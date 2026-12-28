@@ -1,0 +1,26 @@
+{
+  "offer_id": "1001",
+  "offer_reference": "SUMMER-OFFSITE",
+  "currency": "EUR",
+  "number_of_persons": 20,
+  "lines": [
+    {
+      "consumer_line_id": "hotel-single",
+      "name": "Hotel single room",
+      "offer_quantity": "40",
+      "in_price_excl_vat": "120.00",
+      "in_price_incl_vat": "132.00",
+      "vat_percentage": "10",
+      "supplier_name": "Example Hotel"
+    },
+    {
+      "consumer_line_id": "airport-coach",
+      "name": "Airport transfer, coach",
+      "offer_quantity": "2",
+      "in_price_excl_vat": "250.00",
+      "in_price_incl_vat": "302.50",
+      "vat_percentage": "21",
+      "supplier_name": "Example Coaches"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "invoice_number": "T25-A-DUP2",
+  "supplier_name": "Nordic AV Rentals",
+  "layout": "merged_unit",
+  "invoice_date": "2026-04-10",
+  "currency": "NOK",
+  "offer_reference": "T25-A",
+  "stated_participants": 40,
+  "lines": [
+    {
+      "description": "Service 0",
+      "quantity": "13.33",
+      "unit": "pcs",
+      "unit_price": "200.00",
+      "vat_percentage": "15",
+      "net_amount": "2666.00"
+    }
+  ],
+  "stated_subtotal_net": "2666.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "15",
+      "base": "2666.00",
+      "vat_amount": "399.90"
+    }
+  ],
+  "stated_total": "3065.90"
+}

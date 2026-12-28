@@ -1,0 +1,52 @@
+{
+  "event_reference": "T17-B",
+  "currency": "EUR",
+  "findings": [
+    {
+      "finding_class": "UNMATCHED_NEEDS_REVIEW",
+      "kind": "integrity",
+      "budget_line_id": null,
+      "invoice_line_ids": [
+        "T17-B-C1:1"
+      ],
+      "note": "\"Dinner\": no Budget Line bound with confidence.",
+      "exposure": "12800.00"
+    },
+    {
+      "finding_class": "NOT_INVOICED",
+      "kind": "integrity",
+      "budget_line_id": "bl1",
+      "invoice_line_ids": [],
+      "note": "Welcome dinner: budgeted, no Supplier has billed.",
+      "exposure": "12800.00"
+    },
+    {
+      "finding_class": "NOT_INVOICED",
+      "kind": "integrity",
+      "budget_line_id": "bl2",
+      "invoice_line_ids": [],
+      "note": "Farewell dinner: budgeted, no Supplier has billed.",
+      "exposure": "13800.00"
+    }
+  ],
+  "known_pairings": {
+    "T17-B-C1:1": null
+  },
+  "quarantined_invoice_ids": [],
+  "attribution_invariant": {
+    "net_invoiced": "12800.00",
+    "net_budgeted": "26600.00",
+    "sum_money_findings": "0.00",
+    "sum_needs_review_net": "12800.00",
+    "sum_not_invoiced": "26600.00",
+    "variance": "-13800.00",
+    "identity": "0.00 + 12800.00 - 26600.00 = -13800.00 = 12800.00 - 26600.00"
+  },
+  "tuple_id": "T17",
+  "dims": {
+    "extraction": "clean",
+    "matching": "missing-distinctive-terms",
+    "scenario": "unmatched_needs_review",
+    "variant": "1"
+  }
+}

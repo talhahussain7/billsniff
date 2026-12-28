@@ -1,0 +1,29 @@
+{
+  "event_reference": "T20-B",
+  "currency": "EUR",
+  "findings": [],
+  "known_pairings": {
+    "T20-B-H0:1": "bl1",
+    "T20-B-H1:1": "bl1",
+    "T20-B-H2:1": "bl1",
+    "T20-B-H3:1": "bl1",
+    "T20-B-H4:1": "bl1"
+  },
+  "quarantined_invoice_ids": [],
+  "attribution_invariant": {
+    "net_invoiced": "5100.00",
+    "net_budgeted": "5100.00",
+    "sum_money_findings": "0.00",
+    "sum_needs_review_net": "0.00",
+    "sum_not_invoiced": "0.00",
+    "variance": "0.00",
+    "identity": "0.00 + 0.00 - 0.00 = 0.00 = 5100.00 - 5100.00"
+  },
+  "tuple_id": "T20",
+  "dims": {
+    "extraction": "clean",
+    "matching": "safe-near-duplicate-cluster",
+    "scenario": "exact_match",
+    "variant": "1"
+  }
+}

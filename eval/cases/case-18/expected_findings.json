@@ -1,0 +1,34 @@
+{
+  "event_reference": "T10-B",
+  "currency": "EUR",
+  "findings": [
+    {
+      "finding_class": "HEADCOUNT_MISMATCH",
+      "kind": "integrity",
+      "budget_line_id": null,
+      "invoice_line_ids": [],
+      "note": "Budget assumes 49 participants; T10-B-C1 states 54."
+    }
+  ],
+  "known_pairings": {
+    "T10-B-V1:1": "bl1",
+    "T10-B-C1:1": "bl2"
+  },
+  "quarantined_invoice_ids": [],
+  "attribution_invariant": {
+    "net_invoiced": "35728.00",
+    "net_budgeted": "35728.00",
+    "sum_money_findings": "0.00",
+    "sum_needs_review_net": "0.00",
+    "sum_not_invoiced": "0.00",
+    "variance": "0.00",
+    "identity": "0.00 + 0.00 - 0.00 = 0.00 = 35728.00 - 35728.00"
+  },
+  "tuple_id": "T10",
+  "dims": {
+    "extraction": "french",
+    "matching": "exact",
+    "scenario": "headcount_mismatch",
+    "variant": "1"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": "2",
+  "offer_id": "T16-A",
+  "currency": "NOK",
+  "number_of_persons": 15,
+  "lines": [
+    {
+      "consumer_line_id": "bl1",
+      "name": "Airport transfer, coach",
+      "offer_quantity": "1",
+      "in_price_excl_vat": "3000.00",
+      "in_price_incl_vat": "3450.0",
+      "vat_percentage": "15",
+      "supplier_name": "Nordkap Transfers"
+    },
+    {
+      "consumer_line_id": "bl2",
+      "name": "Airport transfer, minibus",
+      "offer_quantity": "1",
+      "in_price_excl_vat": "1800.00",
+      "in_price_incl_vat": "2070.0",
+      "vat_percentage": "15",
+      "supplier_name": "Nordkap Transfers"
+    }
+  ]
+}

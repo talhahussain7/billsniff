@@ -1,0 +1,28 @@
+{
+  "invoice_number": "T36-A-A2",
+  "supplier_name": "Polar AV Solutions",
+  "layout": "fancy",
+  "invoice_date": "2026-04-04",
+  "currency": "NOK",
+  "offer_reference": "T36-A",
+  "stated_participants": 25,
+  "lines": [
+    {
+      "description": "AV equipment",
+      "quantity": "1",
+      "unit": "pcs",
+      "unit_price": "580.00",
+      "vat_percentage": "15",
+      "net_amount": "580.00"
+    }
+  ],
+  "stated_subtotal_net": "580.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "15",
+      "base": "580.00",
+      "vat_amount": "87.00"
+    }
+  ],
+  "stated_total": "667.00"
+}

@@ -1,0 +1,48 @@
+{
+  "event_reference": "T05-A",
+  "currency": "NOK",
+  "findings": [
+    {
+      "finding_class": "SUPPLIER_MISMATCH",
+      "kind": "integrity",
+      "budget_line_id": "bl2",
+      "invoice_line_ids": [
+        "T05-A-X1:1"
+      ],
+      "note": "Lunch buffet: Budget expected Arctic Catering AS, also billed by Nordic AV Rentals."
+    },
+    {
+      "finding_class": "CROSS_SUPPLIER_DUPLICATE",
+      "kind": "money",
+      "budget_line_id": "bl2",
+      "invoice_line_ids": [
+        "T05-A-C1:1",
+        "T05-A-X1:1"
+      ],
+      "note": "Lunch buffet: billed by 2 Suppliers (Arctic Catering AS, Nordic AV Rentals).",
+      "impact": "12864.00"
+    }
+  ],
+  "known_pairings": {
+    "T05-A-V1:1": "bl1",
+    "T05-A-C1:1": "bl2",
+    "T05-A-X1:1": "bl2"
+  },
+  "quarantined_invoice_ids": [],
+  "attribution_invariant": {
+    "net_invoiced": "38024.00",
+    "net_budgeted": "25160.00",
+    "sum_money_findings": "12864.00",
+    "sum_needs_review_net": "0.00",
+    "sum_not_invoiced": "0.00",
+    "variance": "12864.00",
+    "identity": "12864.00 + 0.00 - 0.00 = 12864.00 = 38024.00 - 25160.00"
+  },
+  "tuple_id": "T05",
+  "dims": {
+    "extraction": "landscape",
+    "matching": "wrong-supplier",
+    "scenario": "cross_supplier_duplicate",
+    "variant": "0"
+  }
+}

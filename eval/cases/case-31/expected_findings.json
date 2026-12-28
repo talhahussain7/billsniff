@@ -1,0 +1,53 @@
+{
+  "event_reference": "T24-A",
+  "currency": "NOK",
+  "findings": [
+    {
+      "finding_class": "QUANTITY_VARIANCE",
+      "kind": "money",
+      "budget_line_id": "bl0",
+      "invoice_line_ids": [
+        "T24-A-S0-0:1",
+        "T24-A-S0-extra0:1",
+        "T24-A-S0-extra1:1"
+      ],
+      "note": "Service 0: 80 billed vs 40 budgeted at 200.",
+      "impact": "8000.00"
+    },
+    {
+      "finding_class": "NOT_INVOICED",
+      "kind": "integrity",
+      "budget_line_id": "bl5",
+      "invoice_line_ids": [],
+      "note": "Service 5: budgeted, no Supplier has billed.",
+      "exposure": "7200.00"
+    }
+  ],
+  "known_pairings": {
+    "T24-A-S0-0:1": "bl0",
+    "T24-A-S1-0:1": "bl1",
+    "T24-A-S2-0:1": "bl2",
+    "T24-A-S3-0:1": "bl3",
+    "T24-A-S4-0:1": "bl4",
+    "T24-A-S0-extra0:1": "bl0",
+    "T24-A-S0-extra1:1": "bl0"
+  },
+  "quarantined_invoice_ids": [],
+  "attribution_invariant": {
+    "net_invoiced": "26800.00",
+    "net_budgeted": "26000.00",
+    "sum_money_findings": "8000.00",
+    "sum_needs_review_net": "0.00",
+    "sum_not_invoiced": "7200.00",
+    "variance": "800.00",
+    "identity": "8000.00 + 0.00 - 7200.00 = 800.00 = 26800.00 - 26000.00"
+  },
+  "tuple_id": "T24",
+  "dims": {
+    "extraction": "mixed",
+    "matching": "exact",
+    "scenario": "not_invoiced",
+    "scale": "7-invoices-5-suppliers",
+    "variant": "0"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "event_reference": "T09-A",
+  "currency": "NOK",
+  "findings": [],
+  "known_pairings": {
+    "T09-A-V1:1": "bl0",
+    "T09-A-V1:2": "bl1",
+    "T09-A-V1:3": "bl2",
+    "T09-A-V1:4": "bl3",
+    "T09-A-V1:5": "bl4",
+    "T09-A-V1:6": "bl5",
+    "T09-A-V1:7": "bl6",
+    "T09-A-V1:8": "bl7",
+    "T09-A-V1:9": "bl8",
+    "T09-A-V1:10": "bl9",
+    "T09-A-V1:11": "bl10"
+  },
+  "quarantined_invoice_ids": [],
+  "attribution_invariant": {
+    "net_invoiced": "9190.00",
+    "net_budgeted": "9190.00",
+    "sum_money_findings": "0.00",
+    "sum_needs_review_net": "0.00",
+    "sum_not_invoiced": "0.00",
+    "variance": "0.00",
+    "identity": "0.00 + 0.00 - 0.00 = 0.00 = 9190.00 - 9190.00"
+  },
+  "tuple_id": "T09",
+  "dims": {
+    "extraction": "multiline",
+    "matching": "exact",
+    "scenario": "zero_findings",
+    "lines": "11",
+    "variant": "0"
+  }
+}

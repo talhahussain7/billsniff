@@ -1,0 +1,28 @@
+{
+  "invoice_number": "T24-B-S1-0",
+  "supplier_name": "Arctic Catering AS",
+  "layout": "reordered",
+  "invoice_date": "2026-05-09",
+  "currency": "EUR",
+  "offer_reference": "T24-B",
+  "stated_participants": 50,
+  "lines": [
+    {
+      "description": "Service 1",
+      "quantity": "2",
+      "unit": "pcs",
+      "unit_price": "400.00",
+      "vat_percentage": "15",
+      "net_amount": "800.00"
+    }
+  ],
+  "stated_subtotal_net": "800.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "15",
+      "base": "800.00",
+      "vat_amount": "120.00"
+    }
+  ],
+  "stated_total": "920.00"
+}

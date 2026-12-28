@@ -1,0 +1,28 @@
+{
+  "invoice_number": "T32-A-C1",
+  "supplier_name": "Arctic Catering AS",
+  "layout": "standard",
+  "invoice_date": "2026-04-02",
+  "currency": "NOK",
+  "offer_reference": "T32-A",
+  "stated_participants": 77,
+  "lines": [
+    {
+      "description": "Lunch buffet",
+      "quantity": "77",
+      "unit": "pcs",
+      "unit_price": "597.00",
+      "vat_percentage": "15",
+      "net_amount": "45969.00"
+    }
+  ],
+  "stated_subtotal_net": "45969.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "15",
+      "base": "45969.00",
+      "vat_amount": "6895.35"
+    }
+  ],
+  "stated_total": "52864.35"
+}

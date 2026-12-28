@@ -1,0 +1,107 @@
+{
+  "schema_version": "2",
+  "offer_id": "T09-B",
+  "currency": "EUR",
+  "number_of_persons": 31,
+  "lines": [
+    {
+      "consumer_line_id": "bl0",
+      "name": "Meeting room, full day",
+      "offer_quantity": "1",
+      "in_price_excl_vat": "2615.00",
+      "in_price_incl_vat": "3007.25",
+      "vat_percentage": "15",
+      "supplier_name": "Lakeside Venue AS"
+    },
+    {
+      "consumer_line_id": "bl1",
+      "name": "Breakout room hire",
+      "offer_quantity": "1",
+      "in_price_excl_vat": "915.00",
+      "in_price_incl_vat": "1052.25",
+      "vat_percentage": "15",
+      "supplier_name": "Lakeside Venue AS"
+    },
+    {
+      "consumer_line_id": "bl2",
+      "name": "Projector & screen",
+      "offer_quantity": "1",
+      "in_price_excl_vat": "915.00",
+      "in_price_incl_vat": "1052.25",
+      "vat_percentage": "15",
+      "supplier_name": "Lakeside Venue AS"
+    },
+    {
+      "consumer_line_id": "bl3",
+      "name": "Flipcharts & markers",
+      "offer_quantity": "4",
+      "in_price_excl_vat": "87.00",
+      "in_price_incl_vat": "100.05",
+      "vat_percentage": "15",
+      "supplier_name": "Lakeside Venue AS"
+    },
+    {
+      "consumer_line_id": "bl4",
+      "name": "Catering package, refreshments",
+      "offer_quantity": "31",
+      "in_price_excl_vat": "92.00",
+      "in_price_incl_vat": "105.8",
+      "vat_percentage": "15",
+      "supplier_name": "Lakeside Venue AS"
+    },
+    {
+      "consumer_line_id": "bl5",
+      "name": "Bottled water",
+      "offer_quantity": "31",
+      "in_price_excl_vat": "13.00",
+      "in_price_incl_vat": "14.95",
+      "vat_percentage": "15",
+      "supplier_name": "Lakeside Venue AS"
+    },
+    {
+      "consumer_line_id": "bl6",
+      "name": "Delegate badges & lanyards",
+      "offer_quantity": "31",
+      "in_price_excl_vat": "8.00",
+      "in_price_incl_vat": "9.2",
+      "vat_percentage": "15",
+      "supplier_name": "Lakeside Venue AS"
+    },
+    {
+      "consumer_line_id": "bl7",
+      "name": "Wi-Fi access",
+      "offer_quantity": "1",
+      "in_price_excl_vat": "365.00",
+      "in_price_incl_vat": "419.75",
+      "vat_percentage": "15",
+      "supplier_name": "Lakeside Venue AS"
+    },
+    {
+      "consumer_line_id": "bl8",
+      "name": "Cloakroom staffing",
+      "offer_quantity": "1",
+      "in_price_excl_vat": "415.00",
+      "in_price_incl_vat": "477.25",
+      "vat_percentage": "15",
+      "supplier_name": "Lakeside Venue AS"
+    },
+    {
+      "consumer_line_id": "bl9",
+      "name": "Venue cleaning",
+      "offer_quantity": "1",
+      "in_price_excl_vat": "515.00",
+      "in_price_incl_vat": "592.25",
+      "vat_percentage": "15",
+      "supplier_name": "Lakeside Venue AS"
+    },
+    {
+      "consumer_line_id": "bl10",
+      "name": "Registration desk staffing",
+      "offer_quantity": "1",
+      "in_price_excl_vat": "465.00",
+      "in_price_incl_vat": "534.75",
+      "vat_percentage": "15",
+      "supplier_name": "Lakeside Venue AS"
+    }
+  ]
+}

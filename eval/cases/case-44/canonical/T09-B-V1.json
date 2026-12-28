@@ -1,0 +1,108 @@
+{
+  "invoice_number": "T09-B-V1",
+  "supplier_name": "Lakeside Venue AS",
+  "layout": "reordered",
+  "invoice_date": "2026-05-01",
+  "currency": "EUR",
+  "offer_reference": "T09-B",
+  "stated_participants": 31,
+  "lines": [
+    {
+      "description": "Meeting room, full day",
+      "quantity": "1",
+      "unit": "pcs",
+      "unit_price": "2615.00",
+      "vat_percentage": "15",
+      "net_amount": "2615.00"
+    },
+    {
+      "description": "Breakout room hire",
+      "quantity": "1",
+      "unit": "pcs",
+      "unit_price": "915.00",
+      "vat_percentage": "15",
+      "net_amount": "915.00"
+    },
+    {
+      "description": "Projector & screen",
+      "quantity": "1",
+      "unit": "pcs",
+      "unit_price": "915.00",
+      "vat_percentage": "15",
+      "net_amount": "915.00"
+    },
+    {
+      "description": "Flipcharts & markers",
+      "quantity": "4",
+      "unit": "pcs",
+      "unit_price": "87.00",
+      "vat_percentage": "15",
+      "net_amount": "348.00"
+    },
+    {
+      "description": "Catering package, refreshments",
+      "quantity": "31",
+      "unit": "pcs",
+      "unit_price": "92.00",
+      "vat_percentage": "15",
+      "net_amount": "2852.00"
+    },
+    {
+      "description": "Bottled water",
+      "quantity": "31",
+      "unit": "pcs",
+      "unit_price": "13.00",
+      "vat_percentage": "15",
+      "net_amount": "403.00"
+    },
+    {
+      "description": "Delegate badges & lanyards",
+      "quantity": "31",
+      "unit": "pcs",
+      "unit_price": "8.00",
+      "vat_percentage": "15",
+      "net_amount": "248.00"
+    },
+    {
+      "description": "Wi-Fi access",
+      "quantity": "1",
+      "unit": "pcs",
+      "unit_price": "365.00",
+      "vat_percentage": "15",
+      "net_amount": "365.00"
+    },
+    {
+      "description": "Cloakroom staffing",
+      "quantity": "1",
+      "unit": "pcs",
+      "unit_price": "415.00",
+      "vat_percentage": "15",
+      "net_amount": "415.00"
+    },
+    {
+      "description": "Venue cleaning",
+      "quantity": "1",
+      "unit": "pcs",
+      "unit_price": "515.00",
+      "vat_percentage": "15",
+      "net_amount": "515.00"
+    },
+    {
+      "description": "Registration desk staffing",
+      "quantity": "1",
+      "unit": "pcs",
+      "unit_price": "465.00",
+      "vat_percentage": "15",
+      "net_amount": "465.00"
+    }
+  ],
+  "stated_subtotal_net": "10056.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "15",
+      "base": "10056.00",
+      "vat_amount": "1508.40"
+    }
+  ],
+  "stated_total": "11564.40"
+}

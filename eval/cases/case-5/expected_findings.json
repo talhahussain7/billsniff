@@ -1,0 +1,38 @@
+{
+  "event_reference": "T03-A",
+  "currency": "NOK",
+  "findings": [
+    {
+      "finding_class": "UNBUDGETED_LINE",
+      "kind": "money",
+      "budget_line_id": null,
+      "invoice_line_ids": [
+        "T03-A-V1:2"
+      ],
+      "note": "\"Late checkout fee\": no corresponding Budget Line.",
+      "impact": "250.00"
+    }
+  ],
+  "known_pairings": {
+    "T03-A-V1:1": "bl1",
+    "T03-A-V1:2": null,
+    "T03-A-C1:1": "bl2"
+  },
+  "quarantined_invoice_ids": [],
+  "attribution_invariant": {
+    "net_invoiced": "22174.00",
+    "net_budgeted": "21924.00",
+    "sum_money_findings": "250.00",
+    "sum_needs_review_net": "0.00",
+    "sum_not_invoiced": "0.00",
+    "variance": "250.00",
+    "identity": "250.00 + 0.00 - 0.00 = 250.00 = 22174.00 - 21924.00"
+  },
+  "tuple_id": "T03",
+  "dims": {
+    "extraction": "layout-merged_unit",
+    "matching": "synonym",
+    "scenario": "unbudgeted_line",
+    "variant": "0"
+  }
+}

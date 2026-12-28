@@ -1,0 +1,108 @@
+{
+  "invoice_number": "T09-A-V1",
+  "supplier_name": "Fjord Conference Center",
+  "layout": "standard",
+  "invoice_date": "2026-04-01",
+  "currency": "NOK",
+  "offer_reference": "T09-A",
+  "stated_participants": 25,
+  "lines": [
+    {
+      "description": "Meeting room, full day",
+      "quantity": "1",
+      "unit": "pcs",
+      "unit_price": "2600.00",
+      "vat_percentage": "15",
+      "net_amount": "2600.00"
+    },
+    {
+      "description": "Breakout room hire",
+      "quantity": "1",
+      "unit": "pcs",
+      "unit_price": "900.00",
+      "vat_percentage": "15",
+      "net_amount": "900.00"
+    },
+    {
+      "description": "Projector & screen",
+      "quantity": "1",
+      "unit": "pcs",
+      "unit_price": "900.00",
+      "vat_percentage": "15",
+      "net_amount": "900.00"
+    },
+    {
+      "description": "Flipcharts & markers",
+      "quantity": "4",
+      "unit": "pcs",
+      "unit_price": "85.00",
+      "vat_percentage": "15",
+      "net_amount": "340.00"
+    },
+    {
+      "description": "Catering package, refreshments",
+      "quantity": "25",
+      "unit": "pcs",
+      "unit_price": "90.00",
+      "vat_percentage": "15",
+      "net_amount": "2250.00"
+    },
+    {
+      "description": "Bottled water",
+      "quantity": "25",
+      "unit": "pcs",
+      "unit_price": "12.00",
+      "vat_percentage": "15",
+      "net_amount": "300.00"
+    },
+    {
+      "description": "Delegate badges & lanyards",
+      "quantity": "25",
+      "unit": "pcs",
+      "unit_price": "8.00",
+      "vat_percentage": "15",
+      "net_amount": "200.00"
+    },
+    {
+      "description": "Wi-Fi access",
+      "quantity": "1",
+      "unit": "pcs",
+      "unit_price": "350.00",
+      "vat_percentage": "15",
+      "net_amount": "350.00"
+    },
+    {
+      "description": "Cloakroom staffing",
+      "quantity": "1",
+      "unit": "pcs",
+      "unit_price": "400.00",
+      "vat_percentage": "15",
+      "net_amount": "400.00"
+    },
+    {
+      "description": "Venue cleaning",
+      "quantity": "1",
+      "unit": "pcs",
+      "unit_price": "500.00",
+      "vat_percentage": "15",
+      "net_amount": "500.00"
+    },
+    {
+      "description": "Registration desk staffing",
+      "quantity": "1",
+      "unit": "pcs",
+      "unit_price": "450.00",
+      "vat_percentage": "15",
+      "net_amount": "450.00"
+    }
+  ],
+  "stated_subtotal_net": "9190.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "15",
+      "base": "9190.00",
+      "vat_amount": "1378.50"
+    }
+  ],
+  "stated_total": "10568.50"
+}

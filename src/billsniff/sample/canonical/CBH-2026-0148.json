@@ -1,0 +1,27 @@
+{
+  "invoice_number": "CBH-2026-0148",
+  "supplier_name": "Costa Bay Hotel & Convention Centre",
+  "invoice_date": "2026-06-22",
+  "due_date": "2026-07-22",
+  "currency": "NOK",
+  "offer_reference": "DEMO1042",
+  "stated_participants": 30,
+  "lines": [
+    {"line_id": "CBH-2026-0148:1", "description": "Hotel single room, 16-18 Jun", "quantity": "40.00", "unit": "room-night", "unit_price": "1250.00", "vat_percentage": "10", "net_amount": "50000.00"},
+    {"line_id": "CBH-2026-0148:2", "description": "Hotel double room, 16-18 Jun", "quantity": "12.00", "unit": "room-night", "unit_price": "1600.00", "vat_percentage": "10", "net_amount": "19200.00"},
+    {"line_id": "CBH-2026-0148:3", "description": "Conference room, full day", "quantity": "2.00", "unit": "day", "unit_price": "8000.00", "vat_percentage": "21", "net_amount": "16000.00"},
+    {"line_id": "CBH-2026-0148:4", "description": "Meet & Greet, arrival", "quantity": "1.00", "unit": "pcs", "unit_price": "4000.00", "vat_percentage": "21", "net_amount": "4000.00"},
+    {"line_id": "CBH-2026-0148:5", "description": "Dinner buffet, 17 Jun", "quantity": "30.00", "unit": "pcs", "unit_price": "795.00", "vat_percentage": "21", "net_amount": "23850.00"},
+    {"line_id": "CBH-2026-0148:6", "description": "Airport transfer, coach", "quantity": "4.00", "unit": "pcs", "unit_price": "2500.00", "vat_percentage": "21", "net_amount": "10000.00"},
+    {"line_id": "CBH-2026-0148:7", "description": "City tour, guided", "quantity": "25.00", "unit": "pcs", "unit_price": "400.00", "vat_percentage": "21", "net_amount": "10000.00"},
+    {"line_id": "CBH-2026-0148:8", "description": "AV equipment, projector & screen", "quantity": "1.00", "unit": "pcs", "unit_price": "3500.00", "vat_percentage": "21", "net_amount": "3500.00"},
+    {"line_id": "CBH-2026-0148:9", "description": "Late checkout, 18 Jun", "quantity": "6.00", "unit": "room", "unit_price": "500.00", "vat_percentage": "10", "net_amount": "3000.00"},
+    {"line_id": "CBH-2026-0148:10", "description": "Service charge", "quantity": "1.00", "unit": "pcs", "unit_price": "2000.00", "vat_percentage": "21", "net_amount": "2000.00"}
+  ],
+  "stated_subtotal_net": "141550.00",
+  "stated_vat_breakdown": [
+    {"vat_percentage": "10", "base": "72200.00", "vat_amount": "7220.00"},
+    {"vat_percentage": "21", "base": "69350.00", "vat_amount": "14563.50"}
+  ],
+  "stated_total": "163333.50"
+}

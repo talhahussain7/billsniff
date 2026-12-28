@@ -1,0 +1,20 @@
+{
+  "invoice_number": "ATS-2026-0311",
+  "supplier_name": "Aurora Transfer Services S.L.",
+  "invoice_date": "2026-06-25",
+  "due_date": "2026-07-25",
+  "currency": "NOK",
+  "offer_reference": "DEMO1042",
+  "stated_participants": 30,
+  "lines": [
+    {"line_id": "ATS-2026-0311:1", "description": "Airport transfer, coach - arrival 16 Jun", "quantity": "2.00", "unit": "trip", "unit_price": "2500.00", "vat_percentage": "21", "net_amount": "5000.00"},
+    {"line_id": "ATS-2026-0311:2", "description": "City tour, guided", "quantity": "25.00", "unit": "pax", "unit_price": "440.00", "vat_percentage": "21", "net_amount": "11000.00"},
+    {"line_id": "ATS-2026-0311:3", "description": "Waiting time at airport, coach", "quantity": "1.50", "unit": "hour", "unit_price": "900.00", "vat_percentage": "21", "net_amount": "1350.00"},
+    {"line_id": "ATS-2026-0311:4", "description": "Fuel surcharge", "quantity": "1.00", "unit": "pcs", "unit_price": "650.00", "vat_percentage": "21", "net_amount": "650.00"}
+  ],
+  "stated_subtotal_net": "18000.00",
+  "stated_vat_breakdown": [
+    {"vat_percentage": "21", "base": "18000.00", "vat_amount": "3780.00"}
+  ],
+  "stated_total": "21780.00"
+}

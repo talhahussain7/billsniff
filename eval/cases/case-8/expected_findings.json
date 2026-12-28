@@ -1,0 +1,35 @@
+{
+  "event_reference": "T04-B",
+  "currency": "EUR",
+  "findings": [
+    {
+      "finding_class": "NOT_INVOICED",
+      "kind": "integrity",
+      "budget_line_id": "bl3",
+      "invoice_line_ids": [],
+      "note": "Welcome gift: budgeted, no Supplier has billed.",
+      "exposure": "1360.00"
+    }
+  ],
+  "known_pairings": {
+    "T04-B-V1:1": "bl1",
+    "T04-B-C1:1": "bl2"
+  },
+  "quarantined_invoice_ids": [],
+  "attribution_invariant": {
+    "net_invoiced": "26188.00",
+    "net_budgeted": "27548.00",
+    "sum_money_findings": "0.00",
+    "sum_needs_review_net": "0.00",
+    "sum_not_invoiced": "1360.00",
+    "variance": "-1360.00",
+    "identity": "0.00 + 0.00 - 1360.00 = -1360.00 = 26188.00 - 27548.00"
+  },
+  "tuple_id": "T04",
+  "dims": {
+    "extraction": "standard",
+    "matching": "exact",
+    "scenario": "not_invoiced",
+    "variant": "1"
+  }
+}

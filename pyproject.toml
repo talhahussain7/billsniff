@@ -1,0 +1,70 @@
+[project]
+name = "billsniff"
+version = "0.1.0"
+description = "Sniffs out what's wrong with your supplier invoices, using a local AI model to read and plain arithmetic to check."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Talha Hussain" }]
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8.4.2",
+    "httpx>=0.28.1",
+    "jinja2>=3.1.4",
+    "numpy>=2.4.6",
+    "weasyprint>=70.0",
+]
+
+[project.scripts]
+billsniff = "billsniff.cli:cli"
+
+[project.urls]
+Repository = "https://github.com/talhahussain7/billsniff"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.3.1",
+    "pre-commit>=4.6.2",
+    "pytest>=9.1.1",
+    "ruff>=0.16.4",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/billsniff"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q --strict-markers"
+markers = ["requires_model: needs Ollama; left out of `make test`"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "D", "RUF"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D103"]
+"eval/generator/rendering.py" = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+files = ["src", "eval"]
+warn_return_any = true
+warn_unused_configs = true
+warn_unused_ignores = true
+disallow_untyped_defs = true
+
+[[tool.mypy.overrides]]
+module = ["billsniff.reconciliation", "billsniff.reconciliation.*"]
+disallow_any_explicit = true
+strict_equality = true

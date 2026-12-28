@@ -1,0 +1,17 @@
+{
+  "schema_version": "2",
+  "offer_id": "T20-B",
+  "currency": "EUR",
+  "number_of_persons": 20,
+  "lines": [
+    {
+      "consumer_line_id": "bl1",
+      "name": "Hotel single room",
+      "offer_quantity": "5",
+      "in_price_excl_vat": "1020.00",
+      "in_price_incl_vat": "1142.4",
+      "vat_percentage": "12",
+      "supplier_name": "Harborview Hotel"
+    }
+  ]
+}

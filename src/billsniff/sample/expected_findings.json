@@ -1,0 +1,140 @@
+{
+  "event_reference": "DEMO1042",
+  "currency": "NOK",
+  "findings": [
+    {
+      "finding_class": "QUANTITY_VARIANCE",
+      "kind": "money",
+      "impact": "3200.00",
+      "budget_line_id": "3ef0b9872af09efdc8c9aa9f48485d3127a456d8aaadd021910d4e07445a22da",
+      "invoice_line_ids": ["CBH-2026-0148:2"],
+      "note": "Hotel double room: 12 room-nights billed vs 10 budgeted at 1600.00 = +3200.00"
+    },
+    {
+      "finding_class": "PRICE_VARIANCE",
+      "kind": "money",
+      "impact": "1350.00",
+      "budget_line_id": "3452848b3a2f435929e04168318aa2bd7fde43c97745d8f2131c3dae770db098",
+      "invoice_line_ids": ["CBH-2026-0148:5"],
+      "note": "Dinner buffet: 30 x (795.00 - 750.00) = +1350.00"
+    },
+    {
+      "finding_class": "CROSS_SUPPLIER_DUPLICATE",
+      "kind": "money",
+      "impact": "5000.00",
+      "budget_line_id": "e742118012b9c3200347589692494eacabe6d60890c9a8ec98f74daa8a73ac9e",
+      "invoice_line_ids": ["CBH-2026-0148:6", "ATS-2026-0311:1"],
+      "note": "Airport transfer billed by two suppliers, 6 trips vs 4 budgeted. Costa Bay billed 4 x 2500 = 10000, exactly the Budget; the entire net excess (15000.00 - 10000.00) is Aurora Transfer Services S.L. One finding: subsumes quantity variance."
+    },
+    {
+      "finding_class": "CROSS_SUPPLIER_DUPLICATE",
+      "kind": "money",
+      "impact": "11000.00",
+      "budget_line_id": "96c07bc1aa18130fb4fa09c9fdfd5309aad0ff5900918ed8eccbc214229e9f16",
+      "invoice_line_ids": ["CBH-2026-0148:7", "ATS-2026-0311:2"],
+      "note": "City tour billed by two suppliers, 25 + 25 vs 25 budgeted. Costa Bay billed 25 x 400 = 10000, exactly the Budget; the entire net excess (21000.00 - 10000.00) is Aurora Transfer Services S.L., which billed 25 x 440. Subsumes quantity and price variance."
+    },
+    {
+      "finding_class": "UNBUDGETED_LINE",
+      "kind": "money",
+      "impact": "3000.00",
+      "budget_line_id": null,
+      "invoice_line_ids": ["CBH-2026-0148:9"],
+      "note": "Late checkout, 18 Jun - no corresponding Budget Line"
+    },
+    {
+      "finding_class": "UNBUDGETED_LINE",
+      "kind": "money",
+      "impact": "2000.00",
+      "budget_line_id": null,
+      "invoice_line_ids": ["CBH-2026-0148:10"],
+      "note": "Service charge - no corresponding Budget Line"
+    },
+    {
+      "finding_class": "UNBUDGETED_LINE",
+      "kind": "money",
+      "impact": "1350.00",
+      "budget_line_id": null,
+      "invoice_line_ids": ["ATS-2026-0311:3"],
+      "note": "Waiting time at airport, coach - no corresponding Budget Line"
+    },
+    {
+      "finding_class": "UNBUDGETED_LINE",
+      "kind": "money",
+      "impact": "650.00",
+      "budget_line_id": null,
+      "invoice_line_ids": ["ATS-2026-0311:4"],
+      "note": "Fuel surcharge - no corresponding Budget Line"
+    },
+    {
+      "finding_class": "NOT_INVOICED",
+      "kind": "integrity",
+      "exposure": "4500.00",
+      "budget_line_id": "c620516fdf9521b0cfe108749b9ec06e8a08cb4b6e2f8746603dea6e97d4945b",
+      "invoice_line_ids": [],
+      "note": "Welcome drinks, 16 Jun: 30 x 150.00 budgeted, no Supplier has billed. Outstanding exposure, never a saving."
+    },
+    {
+      "finding_class": "VAT_RATE_MISMATCH",
+      "kind": "integrity",
+      "budget_line_id": null,
+      "invoice_line_ids": [],
+      "note": "Reported once for the Event. Budget assumes 10%/15%; Invoices bill 10%/21%. Every matched line budgeted at 15% was billed at 21%, and conference room, Meet & Greet and dinner buffet were budgeted at 10% but billed at 21%.",
+      "rate_mismatches": [
+        {"budget_line_id": "3c4c8071329fa2cea863c3d2ad8c834e6a2bba0d470e9be6767e2a238a6868b7", "budget_rate": "10.00", "billed_rate": "21"},
+        {"budget_line_id": "9545126e4f138ce08fe1a512ceedb242cae8d95dc4f670f88165b371d6ae1ab4", "budget_rate": "10.00", "billed_rate": "21"},
+        {"budget_line_id": "3452848b3a2f435929e04168318aa2bd7fde43c97745d8f2131c3dae770db098", "budget_rate": "10.00", "billed_rate": "21"},
+        {"budget_line_id": "e742118012b9c3200347589692494eacabe6d60890c9a8ec98f74daa8a73ac9e", "budget_rate": "15.00", "billed_rate": "21"},
+        {"budget_line_id": "96c07bc1aa18130fb4fa09c9fdfd5309aad0ff5900918ed8eccbc214229e9f16", "budget_rate": "15.00", "billed_rate": "21"},
+        {"budget_line_id": "0864ef6ee87f48fad3b06e2e883d0808bd7f9a835d2187f778a9cee115a4b65d", "budget_rate": "15.00", "billed_rate": "21"}
+      ]
+    },
+    {
+      "finding_class": "HEADCOUNT_MISMATCH",
+      "kind": "integrity",
+      "budget_line_id": null,
+      "invoice_line_ids": [],
+      "note": "Budget Participant Count is 20; both Invoices state 30. The Budget also disagrees with itself: 4 Budget Lines are priced for quantities above 20 (its room lines imply 30 beds over the 2-night period, dinner and drinks are priced for 30). Participant Count is a single header field. The report states the disagreement and settles nothing."
+    },
+    {
+      "finding_class": "SUPPLIER_MISMATCH",
+      "kind": "integrity",
+      "budget_line_id": "e742118012b9c3200347589692494eacabe6d60890c9a8ec98f74daa8a73ac9e",
+      "invoice_line_ids": ["ATS-2026-0311:1"],
+      "note": "Airport transfer budgeted against Costa Bay Hotel & Convention Centre, also invoiced by Aurora Transfer Services S.L."
+    },
+    {
+      "finding_class": "SUPPLIER_MISMATCH",
+      "kind": "integrity",
+      "budget_line_id": "96c07bc1aa18130fb4fa09c9fdfd5309aad0ff5900918ed8eccbc214229e9f16",
+      "invoice_line_ids": ["ATS-2026-0311:2"],
+      "note": "City tour budgeted against Costa Bay Hotel & Convention Centre, also invoiced by Aurora Transfer Services S.L."
+    }
+  ],
+  "known_pairings": {
+    "CBH-2026-0148:1": "0c90184a5371bd3c0f4942f02c05c7ee198f491ffff73664ee4a1b13c1d6a4e9",
+    "CBH-2026-0148:2": "3ef0b9872af09efdc8c9aa9f48485d3127a456d8aaadd021910d4e07445a22da",
+    "CBH-2026-0148:3": "3c4c8071329fa2cea863c3d2ad8c834e6a2bba0d470e9be6767e2a238a6868b7",
+    "CBH-2026-0148:4": "9545126e4f138ce08fe1a512ceedb242cae8d95dc4f670f88165b371d6ae1ab4",
+    "CBH-2026-0148:5": "3452848b3a2f435929e04168318aa2bd7fde43c97745d8f2131c3dae770db098",
+    "CBH-2026-0148:6": "e742118012b9c3200347589692494eacabe6d60890c9a8ec98f74daa8a73ac9e",
+    "CBH-2026-0148:7": "96c07bc1aa18130fb4fa09c9fdfd5309aad0ff5900918ed8eccbc214229e9f16",
+    "CBH-2026-0148:8": "0864ef6ee87f48fad3b06e2e883d0808bd7f9a835d2187f778a9cee115a4b65d",
+    "CBH-2026-0148:9": null,
+    "CBH-2026-0148:10": null,
+    "ATS-2026-0311:1": "e742118012b9c3200347589692494eacabe6d60890c9a8ec98f74daa8a73ac9e",
+    "ATS-2026-0311:2": "96c07bc1aa18130fb4fa09c9fdfd5309aad0ff5900918ed8eccbc214229e9f16",
+    "ATS-2026-0311:3": null,
+    "ATS-2026-0311:4": null
+  },
+  "attribution_invariant": {
+    "net_invoiced": "159550.00",
+    "net_budgeted": "136500.00",
+    "sum_money_findings": "27550.00",
+    "sum_needs_review_net": "0.00",
+    "sum_not_invoiced": "4500.00",
+    "variance": "23050.00",
+    "identity": "27550.00 + 0.00 - 4500.00 = 23050.00 = 159550.00 - 136500.00"
+  },
+  "attribution_note": "Money Findings sum to 27550.00; Not Invoiced exposure 4500.00 is Integrity and never a saving; 27550.00 - 4500.00 = 23050.00 = invoiced net 159550.00 - budgeted net 136500.00. Per-Supplier: Costa Bay implicated 0.00, Aurora implicated 16000.00, summing to the 16000.00 of Cross-Supplier Duplicate impact without reallocating it."
+}

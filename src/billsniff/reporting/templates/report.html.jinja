@@ -1,0 +1,309 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @page { size: A4; margin: 0.6in; }
+  :root {
+    --ink: #1F1235; --ink-soft: #1B1425; --muted: #5A5070;
+    --paper: #FFFFFF; --lavender: #F4EFFC; --lilac: #E2DAEB;
+    --plum: #301E4E; --plum-tag: #4C3466; --plum-text: #F4F0FC;
+    --coral: #FF6E6C; --coral-ink: #B8302E; --violet: #67568C; --sun: #FBDD74;
+    --font-sans: "Avenir Next", "Nunito Sans", "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { font-family: var(--font-sans); color: var(--ink); font-size: 13px; line-height: 1.5; margin: 0; }
+  h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.01em; color: var(--ink); }
+  .overline { font-size: 11.5px; font-weight: 700; color: var(--violet); }
+  .tabular { font-variant-numeric: tabular-nums; }
+  table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 12.5px; }
+  td, th { overflow-wrap: break-word; }
+  th { font-size: 10.5px; color: var(--ink); font-weight: 700; text-align: left; vertical-align: bottom;
+       padding: 0 10px 6px 0; border-bottom: 2px solid var(--ink); }
+  td { padding: 8px 10px 8px 0; border-bottom: 1px solid var(--lilac); vertical-align: top; }
+  th:first-child, td:first-child { padding-left: 0; }
+  th.num, td.num { padding-left: 10px; }
+  th.num:last-child, td.num:last-child { padding-right: 0; }
+  .num { text-align: right; white-space: nowrap; }
+  .danger { color: var(--coral-ink); font-weight: 700; }
+  .muted { color: var(--muted); }
+  .total-row td { background: var(--lavender); font-weight: 700; }
+  .total-row td:first-child { padding-left: 8px; }
+  .total-row td.num:first-child { padding-left: 0; }
+  .rollup { font-size: 11px; }
+  .rollup th.num, .rollup td.num { padding-left: 4px; padding-right: 6px; }
+  tr { break-inside: avoid; }
+  section { margin-top: 28px; }
+  section.appendix { page-break-before: always; }
+  h2, .section-note { break-after: avoid; }
+
+  header { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; }
+  header > div:first-child { flex: 1 1 60%; }
+  header .meta { flex: 0 1 auto; }
+  header h1 { font-size: 32px; line-height: 1.15; margin-top: 4px; }
+  header .meta { text-align: right; font-size: 11px; line-height: 1.6; color: var(--muted); }
+  .dots { margin-bottom: 10px; font-size: 0; }
+  .dots span { display: inline-block; width: 18px; height: 18px; border: 2px solid var(--ink);
+               border-radius: 50%; margin-right: -6px; }
+
+  .hero { background: var(--plum); color: #fff; border-radius: 4px; padding: 24px 28px; margin-top: 18px;
+          display: flex; gap: 28px; }
+  .hero > .lead { flex: 1.15; min-width: 0; }
+  .hero > .right-col { flex: 1; min-width: 0; }
+  .hero .overline { color: var(--coral); }
+  .hero .variance { font-size: 44px; line-height: 1.1; letter-spacing: -0.02em; font-weight: 700; margin-top: 4px; }
+  .hero .lede { font-size: 13px; color: var(--plum-text); margin-top: 8px; }
+  .hero .lede strong { color: #fff; }
+  .hero .stat-line { display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+                      padding: 7px 0; border-bottom: 1px solid var(--violet); }
+  .hero .stat-line:first-child { padding-top: 0; }
+  .hero .stat-label { font-size: 11.5px; font-weight: 600; color: var(--plum-text); }
+  .hero .stat-value { font-size: 15px; font-weight: 700; text-align: right; }
+  .hero .stat-line > span:last-child { text-align: right; }
+  .hero .stat-sub { font-size: 10.5px; color: var(--lilac); text-align: right; }
+  .hero .badge { display: block; margin-top: 14px; background: var(--coral); color: var(--ink);
+                 border-radius: 3px; padding: 9px 14px; font-size: 12px; font-weight: 600; line-height: 1.5; }
+  .hero .badge strong { font-weight: 700; }
+
+  h2 { font-size: 20px; margin-bottom: 4px; }
+  .section-note { font-size: 12px; color: var(--muted); margin: 0 0 12px; }
+
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .action-card { flex: 1 1 150px; border: 2px solid var(--ink); border-radius: 4px; padding: 12px 14px; break-inside: avoid; }
+  .action-card .impact { font-size: 21px; font-weight: 700; color: var(--coral-ink); }
+  .action-card .title { font-size: 13px; font-weight: 700; margin-top: 4px; }
+  .action-card .meaning { font-size: 12px; color: var(--muted); margin-top: 3px; }
+  .action-card .call { font-size: 12px; margin-top: 5px; }
+
+  .notice { border-radius: 4px; padding: 12px 14px; background: var(--lavender);
+            margin-bottom: 8px; break-inside: avoid; }
+  .notice .row { display: flex; justify-content: space-between; gap: 12px; }
+  .notice .title { font-size: 13px; font-weight: 700; }
+  .notice .amount { font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .notice .detail { font-size: 12px; color: var(--ink-soft); margin-top: 3px; }
+  .notice .meaning { font-size: 11px; color: var(--muted); margin-top: 3px; }
+
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .box { background: var(--lilac); border-radius: 4px; padding: 14px 16px; break-inside: avoid; }
+  .box h3 { font-size: 15px; }
+
+  .pill { display: inline-block; background: var(--sun); color: var(--ink); border: 1.5px solid var(--ink);
+          border-radius: 4px; padding: 1px 8px; font-size: 11px; font-weight: 700; }
+  .attribution-box { border: 2px solid var(--ink); border-radius: 4px; padding: 14px 18px;
+                      font-size: 13px; line-height: 1.9; }
+  .attribution-box .final { border-top: 2px solid var(--ink); margin-top: 6px; padding-top: 6px; font-weight: 700; }
+  .footnote { font-size: 11px; color: var(--muted); line-height: 1.6; margin-top: 10px; max-width: 74ch; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <div class="dots"><span style="background:var(--coral)"></span><span style="background:var(--violet)"></span><span style="background:var(--sun)"></span></div>
+    <div class="overline">billsniff · invoice reconciliation</div>
+    <h1>{{ v.header.event_name }}</h1>
+  </div>
+  <div class="meta">
+    <div>Offer {{ v.header.offer_id }}{% if v.header.offer_ref %} · reference {{ v.header.offer_ref }}{% endif %}</div>
+    <div>{{ v.header.supplier_count }} Suppliers · {{ v.header.invoice_count }} Invoices · {{ v.header.invoice_line_count }} Invoice Lines</div>
+    <div>Currency {{ v.header.currency }}, net of VAT</div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="lead">
+    <div class="overline">Variance</div>
+    <div class="variance tabular">{{ v.header.variance_text }}</div>
+    <div class="lede">
+      {{ v.header.pct_text }} the agreed Budget.
+      {% if v.money.biggest %}Every {{ v.header.currency }} of it is attributed to a named Finding below — the largest
+      single problem is <strong>{{ v.money.biggest.title }}</strong>, {{ v.money.biggest.impact_text }}.{% endif %}
+    </div>
+  </div>
+  <div class="right-col tabular">
+    <div class="stat-line"><span class="stat-label">Budgeted net</span><span class="stat-value">{{ v.header.budgeted_text }}</span></div>
+    <div class="stat-line"><span class="stat-label">Invoiced net</span><span class="stat-value">{{ v.header.invoiced_text }}</span></div>
+    <div class="stat-line">
+      <span class="stat-label">Unbilled exposure</span>
+      <span><span class="stat-value">{{ v.header.exposure_text }}</span><br><span class="stat-sub">{{ v.header.exposure_note }}</span></span>
+    </div>
+    <div class="stat-line">
+      <span class="stat-label">Findings</span>
+      <span><span class="stat-value">{{ v.money.count }} money · {{ v.integrity.count }} integrity</span><br><span class="stat-sub">{{ v.evidence.quarantined_count }} excluded, {{ v.evidence.needs_review_count }} needs review</span></span>
+    </div>
+    <div class="badge"><strong>100%</strong> of the Variance attributed — Attribution Invariant holds</div>
+  </div>
+</section>
+
+{% if v.header.narration %}
+<section>
+  <h2>Summary</h2>
+  <p class="section-note">AI-written from the Findings below.</p>
+  <p class="footnote" style="font-size: 13px; color: inherit;">{{ v.header.narration }}</p>
+</section>
+{% endif %}
+
+{% if v.money.actions %}
+<section>
+  <h2>Take these up first</h2>
+  <p class="section-note">Ranked by absolute impact. {{ v.money.action_count }} calls close {{ v.money.action_share_text }} of the excess.</p>
+  <div class="actions">
+    {% for a in v.money.actions %}
+    <div class="action-card">
+      <div class="impact tabular">{{ a.bare_impact }}</div>
+      <div class="title">{{ a.title }}</div>
+      <div class="meaning">{{ a.label }} — {{ a.meaning }}</div>
+      <div class="call">{% if a.has_supplier_to_call %}Call <strong>{{ a.supplier_text }}</strong>{% else %}{{ a.call_text }}{% endif %}</div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section>
+  <h2>Money Findings</h2>
+  <p class="section-note">{{ v.money.count }} Findings carrying a signed impact. The arithmetic behind each is shown so you can verify it before you raise it.</p>
+  <table>
+    <thead><tr><th class="num" style="width:70px">Impact</th><th style="width:130px">Class</th><th>Finding</th><th style="width:100px">Supplier to call</th><th style="width:80px">Invoice line</th></tr></thead>
+    <tbody>
+      {% for f in v.money.findings %}
+      <tr>
+        <td class="num danger tabular">{{ f.bare_impact }}</td>
+        <td>{{ f.label }}</td>
+        <td><strong>{{ f.title }}</strong>{% if f.detail %} — {{ f.detail }}{% endif %}
+          <div class="muted tabular" style="font-size:11px;margin-top:4px">{{ f.math }}</div></td>
+        <td>{{ f.supplier_text }}</td>
+        <td class="muted" style="font-size:11px">{{ f.ref_text }}</td>
+      </tr>
+      {% endfor %}
+      <tr class="total-row"><td class="num tabular">{{ v.money.total_bare }}</td><td colspan="4" class="muted">Sum of Money Findings</td></tr>
+    </tbody>
+  </table>
+</section>
+
+{% if v.integrity.notices %}
+<section>
+  <h2>Integrity notices</h2>
+  <p class="section-note">The Budget and reality disagree about a fact rather than an amount. None carries a monetary impact; where an amount appears it is context, never an overspend or a saving.</p>
+  {% for n in v.integrity.notices %}
+  <div class="notice">
+    <div class="row"><div class="title">{{ n.label }} — {{ n.title }}</div><div class="amount tabular">{{ n.amount_text }}</div></div>
+    <div class="detail">{{ n.detail }}</div>
+    <div class="meaning">{{ n.meaning }}</div>
+  </div>
+  {% endfor %}
+</section>
+{% endif %}
+
+<section>
+  <h2>Per-Supplier rollup</h2>
+  <p class="section-note">Each row closes: invoiced − budgeted + not billed = impact + implicated{% if v.rollup.has_other %} + other{% endif %}. <strong>Implicated</strong> is what a Supplier billed over what was agreed with it — a memo, already counted in the Shared row, so it is not added into the total.{% if v.rollup.has_other %} <strong>Other</strong> is billing on a line agreed with another Supplier or with nobody, awaiting review, or too small to report.{% endif %}</p>
+  <table class="rollup">
+    <thead><tr><th>Supplier</th><th class="num" style="width:92px">Budgeted</th><th class="num" style="width:92px">Invoiced</th><th class="num" style="width:78px">Not billed</th><th class="num" style="width:88px">Impact</th><th class="num" style="width:88px">Implicated</th>{% if v.rollup.has_other %}<th class="num" style="width:82px">Other</th>{% endif %}<th class="num" style="width:30px">No.</th></tr></thead>
+    <tbody>
+      {% for s in v.rollup.suppliers %}
+      <tr>
+        <td><strong>{{ s.name }}</strong><div class="muted" style="font-size:11px;margin-top:2px">{{ s.invoice_ids }}</div></td>
+        <td class="num tabular">{{ s.budgeted_text }}</td><td class="num tabular">{{ s.invoiced_text }}</td>
+        <td class="num tabular">{{ s.not_invoiced_text }}</td>
+        <td class="num tabular">{{ s.impact_text }}</td><td class="num tabular">{{ s.shared_text }}</td>{% if v.rollup.has_other %}<td class="num tabular">{{ s.other_text }}</td>{% endif %}<td class="num">{{ s.finding_count }}</td>
+      </tr>
+      {% endfor %}
+      {% if v.rollup.has_shared %}
+      <tr>
+        <td>Shared — one Budget Line billed by several Suppliers<div class="muted" style="font-size:11px;margin-top:2px">Impact stays whole here; the Shared implicated column above attributes it per Supplier without double-counting</div></td>
+        <td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num tabular">{{ v.rollup.shared_total_text }}</td><td class="num">—</td>{% if v.rollup.has_other %}<td class="num">—</td>{% endif %}<td class="num">{{ v.rollup.shared_count }}</td>
+      </tr>
+      {% endif %}
+      {% if v.rollup.has_unattributed_shared %}
+      <tr>
+        <td>Unattributed<div class="muted" style="font-size:11px;margin-top:2px">The Budget named no Supplier for these lines, so no Supplier can be shown to have departed from it</div></td>
+        <td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num tabular">{{ v.rollup.unattributed_shared_text }}</td>{% if v.rollup.has_other %}<td class="num">—</td>{% endif %}<td class="num">—</td>
+      </tr>
+      {% endif %}
+      <tr class="total-row"><td>Total</td><td class="num tabular">{{ v.rollup.budgeted_text }}</td><td class="num tabular">{{ v.rollup.invoiced_text }}</td><td class="num tabular">{{ v.rollup.not_invoiced_text }}</td><td class="num tabular">{{ v.rollup.impact_text }}</td><td class="num"></td>{% if v.rollup.has_other %}<td class="num tabular">{{ v.rollup.other_text }}</td>{% endif %}<td></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="appendix">
+  <h2>Budget against billed, line by line</h2>
+  <p class="section-note">All {{ v.header.budget_line_count }} Budget Lines and all {{ v.header.invoice_line_count }} Invoice Lines, matched or not. The audit trail behind the Findings above.</p>
+  <table>
+    <thead><tr><th>Budget Line</th><th class="num" style="width:56px">Qty</th><th class="num" style="width:70px">Budgeted</th><th class="num" style="width:70px">Billed</th><th class="num" style="width:64px">Diff</th><th style="width:140px">Status</th></tr></thead>
+    <tbody>
+      {% for r in v.bridge.budget_rows %}
+      <tr>
+        <td>{{ r.name }}{% if r.billed_by %}<div class="muted" style="font-size:11px;margin-top:2px">{{ r.billed_by }}</div>{% endif %}</td>
+        <td class="num tabular">{{ r.qty_text }}</td><td class="num tabular">{{ r.budgeted_text }}</td>
+        <td class="num tabular">{{ r.billed_text }}</td><td class="num tabular">{{ r.diff_text }}</td>
+        <td class="muted">{{ r.status }}</td>
+      </tr>
+      {% endfor %}
+      {% if v.bridge.has_extra_rows %}
+      <tr><td colspan="6" style="padding-top:14px;font-size:11.5px;font-weight:700;color:var(--violet);border-bottom:2px solid var(--ink)">Invoice Lines with no Budget Line</td></tr>
+      {% endif %}
+      {% for r in v.bridge.extra_rows %}
+      <tr>
+        <td>{{ r.name }}<div class="muted" style="font-size:11px;margin-top:2px">{{ r.supplier }} · {{ r.ref }}</div></td>
+        <td class="num tabular">{{ r.qty_text }}</td><td class="num">—</td>
+        <td class="num tabular">{{ r.billed_text }}</td><td class="num tabular">{{ r.diff_text }}</td>
+        <td class="muted">{{ r.status }}</td>
+      </tr>
+      {% endfor %}
+      <tr class="total-row"><td>Billed vs budgeted</td><td></td><td class="num tabular">{{ v.bridge.budgeted_text }}</td><td class="num tabular">{{ v.bridge.invoiced_text }}</td><td class="num tabular">{{ v.bridge.billed_vs_budgeted_text }}</td><td></td></tr>
+      <tr><td class="muted">Not yet billed — agreed and outstanding, never a saving</td><td></td><td></td><td></td><td class="num tabular">{{ v.bridge.not_yet_billed_text }}</td><td></td></tr>
+      <tr class="total-row"><td>Variance</td><td></td><td></td><td></td><td class="num tabular">{{ v.bridge.variance_text }}</td><td></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>Invoices in this reconciliation</h2>
+  <table>
+    <thead><tr><th>Invoice</th><th>Supplier</th><th class="num" style="width:46px">Lines</th><th class="num" style="width:70px">Net</th><th class="num" style="width:92px">Total</th><th style="width:100px;padding-left:10px">Totals Oracle</th></tr></thead>
+    <tbody>
+      {% for i in v.evidence.invoice_rows %}
+      <tr>
+        <td><strong>{{ i.id }}</strong></td><td>{{ i.supplier }}</td><td class="num">{{ i.line_count }}</td>
+        <td class="num tabular">{{ i.net_text }}</td><td class="num tabular">{{ i.total_text }}</td>
+        <td style="padding-left:10px"><span class="pill">{{ i.oracle }}</span></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <p class="footnote">Each Invoice re-derived its own stated subtotal, per-rate VAT bases and total from its extracted lines. Only Invoices that passed contribute to the Variance.</p>
+</section>
+
+<section class="two-col">
+  <div class="box">
+    <h3>Needs Review — {{ v.evidence.needs_review_count }}</h3>
+    {% for r in v.evidence.needs_review_rows %}
+    <div style="font-size:12.5px;margin-top:8px">{{ r.description }}<div class="muted" style="font-size:11px">{{ r.supplier }} · {{ r.ref }} · {{ r.net_text }} unattributed</div></div>
+    {% endfor %}
+    <p class="footnote" style="margin-top:8px">Invoice Lines that could not be bound to a Budget Line with confidence are shown here rather than resolved silently. {{ v.evidence.needs_review_net_text }} of billing is unattributed.</p>
+  </div>
+  <div class="box">
+    <h3>Excluded — {{ v.evidence.quarantined_count }}</h3>
+    {% for q in v.evidence.quarantine_rows %}
+    <div style="font-size:12.5px;margin-top:8px">{{ q.item }}<div class="muted" style="font-size:11px">{{ q.reason }}</div></div>
+    {% endfor %}
+    <p class="footnote" style="margin-top:8px">An Invoice whose stated totals disagree with its own lines is never reconciled, and a document that never became an Invoice is not billing this report can account for. A repeated Invoice, or one in another currency, is left out too. All are listed above and excluded from every figure.</p>
+  </div>
+</section>
+
+<section style="break-inside:avoid">
+  <div class="overline">Attribution</div>
+  <h2 style="margin-top:6px;margin-bottom:10px">The Variance balances exactly</h2>
+  <div class="attribution-box tabular">
+    <div>{{ v.header.attribution.money_text }} <span class="muted">sum of Money Findings</span></div>
+    <div>+ {{ v.header.attribution.review_text }} <span class="muted">Needs Review net</span></div>
+    <div>− {{ v.header.attribution.exposure_text }} <span class="muted">Not Invoiced</span></div>
+    {% if v.header.attribution.suppressed_text %}<div>{{ v.header.attribution.suppressed_text }} <span class="muted">differences too small to report, and cent rounding</span></div>{% endif %}
+    <div class="final">= {{ v.header.attribution.variance_text }} <span class="muted" style="font-weight:500">= invoiced net {{ v.header.attribution.invoiced_text }} − budgeted net {{ v.header.attribution.budgeted_text }}</span></div>
+  </div>
+  <p class="footnote">Money figures are pure, reproducible arithmetic — no model is reachable from the layer that produced them. Uncertain matches are quarantined or reported as Needs Review rather than silently resolved, and every {{ v.header.currency }} of Variance maps to a named Finding.</p>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "schema_version": "2",
+  "offer_id": "T18-A",
+  "currency": "NOK",
+  "number_of_persons": 15,
+  "lines": [
+    {
+      "consumer_line_id": "bl1",
+      "name": "Hotel single room",
+      "offer_quantity": "10",
+      "in_price_excl_vat": "900.00",
+      "in_price_incl_vat": "1008.0",
+      "vat_percentage": "12",
+      "supplier_name": "Birchwood Hotel"
+    },
+    {
+      "consumer_line_id": "bl2",
+      "name": "Hotel double room",
+      "offer_quantity": "5",
+      "in_price_excl_vat": "1400.00",
+      "in_price_incl_vat": "1568.0",
+      "vat_percentage": "12",
+      "supplier_name": "Birchwood Hotel"
+    }
+  ]
+}

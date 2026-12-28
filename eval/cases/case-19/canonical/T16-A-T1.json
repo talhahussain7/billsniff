@@ -1,0 +1,28 @@
+{
+  "invoice_number": "T16-A-T1",
+  "supplier_name": "Nordkap Transfers",
+  "layout": "standard",
+  "invoice_date": "2026-04-03",
+  "currency": "NOK",
+  "offer_reference": "T16-A",
+  "stated_participants": 15,
+  "lines": [
+    {
+      "description": "Transfer",
+      "quantity": "1",
+      "unit": "pcs",
+      "unit_price": "3000.00",
+      "vat_percentage": "15",
+      "net_amount": "3000.00"
+    }
+  ],
+  "stated_subtotal_net": "3000.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "15",
+      "base": "3000.00",
+      "vat_amount": "450.00"
+    }
+  ],
+  "stated_total": "3450.00"
+}

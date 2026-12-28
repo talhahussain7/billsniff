@@ -1,0 +1,123 @@
+{
+ "schema_version": "2",
+ "offer_id": "1042",
+ "offer_reference": "DEMO1042",
+ "currency": "NOK",
+ "number_of_persons": 20,
+ "lines": [
+  {
+   "consumer_line_id": "0c90184a5371bd3c0f4942f02c05c7ee198f491ffff73664ee4a1b13c1d6a4e9",
+   "name": "Hotel single room, 16-18 Jun",
+   "group_id": "acf12951df45413e9b8efee03fc93987f48e598857329bc63df5bb0af3d0abb4",
+   "group_name": "Package price",
+   "art_no": "VAT10",
+   "offer_quantity": "40",
+   "quantity_unit_text": "room-night",
+   "in_price_excl_vat": "1250.0000",
+   "in_price_incl_vat": "1375.0000",
+   "vat_percentage": "10.00",
+   "period_start": "2026-06-16",
+   "period_end": "2026-06-18",
+   "supplier_name": "Costa Bay Hotel & Convention Centre"
+  },
+  {
+   "consumer_line_id": "3ef0b9872af09efdc8c9aa9f48485d3127a456d8aaadd021910d4e07445a22da",
+   "name": "Hotel double room, 16-18 Jun",
+   "group_id": "acf12951df45413e9b8efee03fc93987f48e598857329bc63df5bb0af3d0abb4",
+   "group_name": "Package price",
+   "art_no": "VAT10-2",
+   "offer_quantity": "10",
+   "quantity_unit_text": "room-night",
+   "in_price_excl_vat": "1600.0000",
+   "in_price_incl_vat": "1760.0000",
+   "vat_percentage": "10.00",
+   "period_start": "2026-06-16",
+   "period_end": "2026-06-18",
+   "supplier_name": "Costa Bay Hotel & Convention Centre"
+  },
+  {
+   "consumer_line_id": "3c4c8071329fa2cea863c3d2ad8c834e6a2bba0d470e9be6767e2a238a6868b7",
+   "name": "Conference room, full day",
+   "group_id": "acf12951df45413e9b8efee03fc93987f48e598857329bc63df5bb0af3d0abb4",
+   "group_name": "Package price",
+   "art_no": "VAT10",
+   "offer_quantity": "2.00",
+   "in_price_excl_vat": "8000.0000",
+   "in_price_incl_vat": "8800.0000",
+   "vat_percentage": "10.00",
+   "supplier_name": "Costa Bay Hotel & Convention Centre"
+  },
+  {
+   "consumer_line_id": "9545126e4f138ce08fe1a512ceedb242cae8d95dc4f670f88165b371d6ae1ab4",
+   "name": "Meet & Greet, arrival",
+   "group_id": "acf12951df45413e9b8efee03fc93987f48e598857329bc63df5bb0af3d0abb4",
+   "group_name": "Package price",
+   "art_no": "VAT10",
+   "offer_quantity": "1.00",
+   "in_price_excl_vat": "4000.0000",
+   "in_price_incl_vat": "4400.0000",
+   "vat_percentage": "10.00",
+   "supplier_name": "Costa Bay Hotel & Convention Centre"
+  },
+  {
+   "consumer_line_id": "3452848b3a2f435929e04168318aa2bd7fde43c97745d8f2131c3dae770db098",
+   "name": "Dinner buffet, 17 Jun",
+   "group_id": "93e79b74a93a9331ed736402aace7fce59b9356ec6aac85f17478082d5e7edb0",
+   "group_name": "Extras/add ons",
+   "art_no": "VAT10",
+   "offer_quantity": "30.00",
+   "in_price_excl_vat": "750.0000",
+   "in_price_incl_vat": "825.0000",
+   "vat_percentage": "10.00",
+   "supplier_name": "Costa Bay Hotel & Convention Centre"
+  },
+  {
+   "consumer_line_id": "e742118012b9c3200347589692494eacabe6d60890c9a8ec98f74daa8a73ac9e",
+   "name": "Airport transfer, coach",
+   "group_id": "93e79b74a93a9331ed736402aace7fce59b9356ec6aac85f17478082d5e7edb0",
+   "group_name": "Extras/add ons",
+   "art_no": "VAT15",
+   "offer_quantity": "4.00",
+   "in_price_excl_vat": "2500.0000",
+   "in_price_incl_vat": "2875.0000",
+   "vat_percentage": "15.00",
+   "supplier_name": "Costa Bay Hotel & Convention Centre"
+  },
+  {
+   "consumer_line_id": "96c07bc1aa18130fb4fa09c9fdfd5309aad0ff5900918ed8eccbc214229e9f16",
+   "name": "City tour, guided",
+   "group_id": "93e79b74a93a9331ed736402aace7fce59b9356ec6aac85f17478082d5e7edb0",
+   "group_name": "Extras/add ons",
+   "art_no": "VAT15",
+   "offer_quantity": "25.00",
+   "in_price_excl_vat": "400.0000",
+   "in_price_incl_vat": "460.0000",
+   "vat_percentage": "15.00",
+   "supplier_name": "Costa Bay Hotel & Convention Centre"
+  },
+  {
+   "consumer_line_id": "0864ef6ee87f48fad3b06e2e883d0808bd7f9a835d2187f778a9cee115a4b65d",
+   "name": "AV equipment, projector & screen",
+   "group_id": "93e79b74a93a9331ed736402aace7fce59b9356ec6aac85f17478082d5e7edb0",
+   "group_name": "Extras/add ons",
+   "art_no": "VAT15",
+   "offer_quantity": "1.00",
+   "in_price_excl_vat": "3500.0000",
+   "in_price_incl_vat": "4025.0000",
+   "vat_percentage": "15.00",
+   "supplier_name": "Costa Bay Hotel & Convention Centre"
+  },
+  {
+   "consumer_line_id": "c620516fdf9521b0cfe108749b9ec06e8a08cb4b6e2f8746603dea6e97d4945b",
+   "name": "Welcome drinks, 16 Jun",
+   "group_id": "93e79b74a93a9331ed736402aace7fce59b9356ec6aac85f17478082d5e7edb0",
+   "group_name": "Extras/add ons",
+   "art_no": "VAT10",
+   "offer_quantity": "30",
+   "in_price_excl_vat": "150.0000",
+   "in_price_incl_vat": "165.0000",
+   "vat_percentage": "10.00",
+   "supplier_name": "Costa Bay Hotel & Convention Centre"
+  }
+ ]
+}

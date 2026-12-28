@@ -1,0 +1,36 @@
+{
+  "invoice_number": "T03-B-V1",
+  "supplier_name": "Lakeside Venue AS",
+  "layout": "merged_unit",
+  "invoice_date": "2026-05-01",
+  "currency": "EUR",
+  "offer_reference": "T03-B",
+  "stated_participants": 31,
+  "lines": [
+    {
+      "description": "Meeting room, full day",
+      "quantity": "2",
+      "unit": "pcs",
+      "unit_price": "6274.00",
+      "vat_percentage": "15",
+      "net_amount": "12548.00"
+    },
+    {
+      "description": "Late checkout fee",
+      "quantity": "1",
+      "unit": "pcs",
+      "unit_price": "250.00",
+      "vat_percentage": "15",
+      "net_amount": "250.00"
+    }
+  ],
+  "stated_subtotal_net": "12798.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "15",
+      "base": "12798.00",
+      "vat_amount": "1919.70"
+    }
+  ],
+  "stated_total": "14717.70"
+}

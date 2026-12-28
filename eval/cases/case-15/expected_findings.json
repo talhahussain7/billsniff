@@ -1,0 +1,43 @@
+{
+  "event_reference": "T08-A",
+  "currency": "NOK",
+  "findings": [
+    {
+      "finding_class": "EXTRACTION_QUARANTINED",
+      "kind": "integrity",
+      "budget_line_id": null,
+      "invoice_line_ids": [],
+      "note": "T08-A-V1: stated total does not agree with its own line items."
+    },
+    {
+      "finding_class": "NOT_INVOICED",
+      "kind": "integrity",
+      "budget_line_id": "bl1",
+      "invoice_line_ids": [],
+      "note": "Meeting room, full day: budgeted, no Supplier has billed.",
+      "exposure": "12518.00"
+    }
+  ],
+  "known_pairings": {
+    "T08-A-C1:1": "bl2"
+  },
+  "quarantined_invoice_ids": [
+    "T08-A-V1"
+  ],
+  "attribution_invariant": {
+    "net_invoiced": "18081.00",
+    "net_budgeted": "30599.00",
+    "sum_money_findings": "0.00",
+    "sum_needs_review_net": "0.00",
+    "sum_not_invoiced": "12518.00",
+    "variance": "-12518.00",
+    "identity": "0.00 + 0.00 - 12518.00 = -12518.00 = 18081.00 - 30599.00"
+  },
+  "tuple_id": "T08",
+  "dims": {
+    "extraction": "conflicting_totals",
+    "matching": "n/a",
+    "scenario": "extraction_quarantined",
+    "variant": "0"
+  }
+}

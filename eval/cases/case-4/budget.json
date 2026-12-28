@@ -1,0 +1,26 @@
+{
+  "schema_version": "2",
+  "offer_id": "T02-B",
+  "currency": "EUR",
+  "number_of_persons": 28,
+  "lines": [
+    {
+      "consumer_line_id": "bl1",
+      "name": "Meeting room, full day",
+      "offer_quantity": "2",
+      "in_price_excl_vat": "6237.00",
+      "in_price_incl_vat": "7172.55",
+      "vat_percentage": "15",
+      "supplier_name": "Lakeside Venue AS"
+    },
+    {
+      "consumer_line_id": "bl2",
+      "name": "Lunch buffet",
+      "offer_quantity": "28",
+      "in_price_excl_vat": "373.00",
+      "in_price_incl_vat": "428.95",
+      "vat_percentage": "15",
+      "supplier_name": "Nordvik Catering"
+    }
+  ]
+}

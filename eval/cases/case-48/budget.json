@@ -1,0 +1,35 @@
+{
+  "schema_version": "2",
+  "offer_id": "T36-B",
+  "currency": "EUR",
+  "number_of_persons": 30,
+  "lines": [
+    {
+      "consumer_line_id": "bl1",
+      "name": "Meeting room, full day",
+      "offer_quantity": "2",
+      "in_price_excl_vat": "6200.00",
+      "in_price_incl_vat": "7130.0",
+      "vat_percentage": "15",
+      "supplier_name": "Lakeside Venue AS"
+    },
+    {
+      "consumer_line_id": "bl2",
+      "name": "Lunch buffet",
+      "offer_quantity": "30",
+      "in_price_excl_vat": "360.00",
+      "in_price_incl_vat": "414.0",
+      "vat_percentage": "15",
+      "supplier_name": "Nordvik Catering"
+    },
+    {
+      "consumer_line_id": "bl3",
+      "name": "AV equipment",
+      "offer_quantity": "5",
+      "in_price_excl_vat": "525.00",
+      "in_price_incl_vat": "603.75",
+      "vat_percentage": "15",
+      "supplier_name": "Polar AV Solutions"
+    }
+  ]
+}

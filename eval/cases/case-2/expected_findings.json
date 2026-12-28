@@ -1,0 +1,37 @@
+{
+  "event_reference": "T01-B",
+  "currency": "EUR",
+  "findings": [
+    {
+      "finding_class": "QUANTITY_VARIANCE",
+      "kind": "money",
+      "budget_line_id": "bl2",
+      "invoice_line_ids": [
+        "T01-B-C1:1"
+      ],
+      "note": "Lunch buffet: 30 billed vs 25 budgeted at 360.",
+      "impact": "1800.00"
+    }
+  ],
+  "known_pairings": {
+    "T01-B-V1:1": "bl1",
+    "T01-B-C1:1": "bl2"
+  },
+  "quarantined_invoice_ids": [],
+  "attribution_invariant": {
+    "net_invoiced": "23200.00",
+    "net_budgeted": "21400.00",
+    "sum_money_findings": "1800.00",
+    "sum_needs_review_net": "0.00",
+    "sum_not_invoiced": "0.00",
+    "variance": "1800.00",
+    "identity": "1800.00 + 0.00 - 0.00 = 1800.00 = 23200.00 - 21400.00"
+  },
+  "tuple_id": "T01",
+  "dims": {
+    "extraction": "clean",
+    "matching": "exact",
+    "scenario": "quantity_variance",
+    "variant": "1"
+  }
+}

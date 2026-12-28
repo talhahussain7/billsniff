@@ -1,0 +1,36 @@
+{
+  "invoice_number": "T18-A-H1",
+  "supplier_name": "Birchwood Hotel",
+  "layout": "fancy",
+  "invoice_date": "2026-04-05",
+  "currency": "NOK",
+  "offer_reference": "T18-A",
+  "stated_participants": 15,
+  "lines": [
+    {
+      "description": "Hotel single room",
+      "quantity": "10",
+      "unit": "pcs",
+      "unit_price": "950.00",
+      "vat_percentage": "12",
+      "net_amount": "9500.00"
+    },
+    {
+      "description": "Hotel double room",
+      "quantity": "7",
+      "unit": "pcs",
+      "unit_price": "1400.00",
+      "vat_percentage": "12",
+      "net_amount": "9800.00"
+    }
+  ],
+  "stated_subtotal_net": "19300.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "12",
+      "base": "19300.00",
+      "vat_amount": "2316.00"
+    }
+  ],
+  "stated_total": "21616.00"
+}

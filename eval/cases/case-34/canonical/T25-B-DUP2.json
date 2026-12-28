@@ -1,0 +1,28 @@
+{
+  "invoice_number": "T25-B-DUP2",
+  "supplier_name": "Polar AV Solutions",
+  "layout": "merged_unit",
+  "invoice_date": "2026-05-10",
+  "currency": "EUR",
+  "offer_reference": "T25-B",
+  "stated_participants": 50,
+  "lines": [
+    {
+      "description": "Service 0",
+      "quantity": "16.67",
+      "unit": "pcs",
+      "unit_price": "200.00",
+      "vat_percentage": "15",
+      "net_amount": "3334.00"
+    }
+  ],
+  "stated_subtotal_net": "3334.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "15",
+      "base": "3334.00",
+      "vat_amount": "500.10"
+    }
+  ],
+  "stated_total": "3834.10"
+}

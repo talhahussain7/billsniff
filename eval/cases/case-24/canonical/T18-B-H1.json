@@ -1,0 +1,36 @@
+{
+  "invoice_number": "T18-B-H1",
+  "supplier_name": "Harborview Hotel",
+  "layout": "french",
+  "invoice_date": "2026-05-05",
+  "currency": "EUR",
+  "offer_reference": "T18-B",
+  "stated_participants": 20,
+  "lines": [
+    {
+      "description": "Hotel single room",
+      "quantity": "13",
+      "unit": "pcs",
+      "unit_price": "1010.00",
+      "vat_percentage": "12",
+      "net_amount": "13130.00"
+    },
+    {
+      "description": "Hotel double room",
+      "quantity": "9",
+      "unit": "pcs",
+      "unit_price": "1500.00",
+      "vat_percentage": "12",
+      "net_amount": "13500.00"
+    }
+  ],
+  "stated_subtotal_net": "26630.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "12",
+      "base": "26630.00",
+      "vat_amount": "3195.60"
+    }
+  ],
+  "stated_total": "29825.60"
+}

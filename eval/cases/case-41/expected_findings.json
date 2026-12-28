@@ -1,0 +1,26 @@
+{
+  "event_reference": "T35-A",
+  "currency": "NOK",
+  "findings": [],
+  "known_pairings": {
+    "T35-A-V1:1": "bl1",
+    "T35-A-C1:1": "bl2"
+  },
+  "quarantined_invoice_ids": [],
+  "attribution_invariant": {
+    "net_invoiced": "62280.00",
+    "net_budgeted": "62280.00",
+    "sum_money_findings": "0.00",
+    "sum_needs_review_net": "0.00",
+    "sum_not_invoiced": "0.00",
+    "variance": "0.00",
+    "identity": "0.00 + 0.00 - 0.00 = 0.00 = 62280.00 - 62280.00"
+  },
+  "tuple_id": "T35",
+  "dims": {
+    "extraction": "clean",
+    "matching": "exact",
+    "scenario": "zero_findings",
+    "variant": "0"
+  }
+}

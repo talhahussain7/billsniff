@@ -1,0 +1,36 @@
+{
+  "event_reference": "T07-A",
+  "currency": "NOK",
+  "findings": [
+    {
+      "finding_class": "SUPPLIER_MISMATCH",
+      "kind": "integrity",
+      "budget_line_id": "bl2",
+      "invoice_line_ids": [
+        "T07-A-C1:1"
+      ],
+      "note": "Lunch buffet: Budget expected Arctic Catering AS, also billed by Nordvik Catering."
+    }
+  ],
+  "known_pairings": {
+    "T07-A-V1:1": "bl1",
+    "T07-A-C1:1": "bl2"
+  },
+  "quarantined_invoice_ids": [],
+  "attribution_invariant": {
+    "net_invoiced": "28708.00",
+    "net_budgeted": "28708.00",
+    "sum_money_findings": "0.00",
+    "sum_needs_review_net": "0.00",
+    "sum_not_invoiced": "0.00",
+    "variance": "0.00",
+    "identity": "0.00 + 0.00 - 0.00 = 0.00 = 28708.00 - 28708.00"
+  },
+  "tuple_id": "T07",
+  "dims": {
+    "extraction": "fancy",
+    "matching": "exact",
+    "scenario": "supplier_mismatch",
+    "variant": "0"
+  }
+}

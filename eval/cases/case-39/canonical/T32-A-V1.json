@@ -1,0 +1,36 @@
+{
+  "invoice_number": "T32-A-V1",
+  "supplier_name": "Fjord Conference Center",
+  "layout": "standard",
+  "invoice_date": "2026-04-01",
+  "currency": "NOK",
+  "offer_reference": "T32-A",
+  "stated_participants": 77,
+  "lines": [
+    {
+      "description": "Meeting room, full day",
+      "quantity": "2",
+      "unit": "pcs",
+      "unit_price": "6703.00",
+      "vat_percentage": "15",
+      "net_amount": "13406.00"
+    },
+    {
+      "description": "Booking fee",
+      "quantity": "1",
+      "unit": "fee",
+      "unit_price": "150.00",
+      "vat_percentage": "15",
+      "net_amount": "150.00"
+    }
+  ],
+  "stated_subtotal_net": "13556.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "15",
+      "base": "13556.00",
+      "vat_amount": "2033.40"
+    }
+  ],
+  "stated_total": "15589.40"
+}

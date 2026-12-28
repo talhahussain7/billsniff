@@ -1,0 +1,28 @@
+{
+  "invoice_number": "T24-A-S0-extra0",
+  "supplier_name": "Fjord Conference Center",
+  "layout": "standard",
+  "invoice_date": "2026-04-14",
+  "currency": "NOK",
+  "offer_reference": "T24-A",
+  "stated_participants": 40,
+  "lines": [
+    {
+      "description": "Service 0",
+      "quantity": "20",
+      "unit": "pcs",
+      "unit_price": "200.00",
+      "vat_percentage": "15",
+      "net_amount": "4000.00"
+    }
+  ],
+  "stated_subtotal_net": "4000.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "15",
+      "base": "4000.00",
+      "vat_amount": "600.00"
+    }
+  ],
+  "stated_total": "4600.00"
+}

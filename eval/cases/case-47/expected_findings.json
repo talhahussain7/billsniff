@@ -1,0 +1,81 @@
+{
+  "event_reference": "T36-A",
+  "currency": "NOK",
+  "findings": [
+    {
+      "finding_class": "UNBUDGETED_LINE",
+      "kind": "money",
+      "budget_line_id": null,
+      "invoice_line_ids": [
+        "T36-A-V1:2"
+      ],
+      "note": "\"Late checkout fee\": no corresponding Budget Line.",
+      "impact": "250.00"
+    },
+    {
+      "finding_class": "PRICE_VARIANCE",
+      "kind": "money",
+      "budget_line_id": "bl1",
+      "invoice_line_ids": [
+        "T36-A-V1:1"
+      ],
+      "note": "Meeting room, full day: 2 x (6150 - 6000).",
+      "impact": "300.00"
+    },
+    {
+      "finding_class": "QUANTITY_VARIANCE",
+      "kind": "money",
+      "budget_line_id": "bl2",
+      "invoice_line_ids": [
+        "T36-A-C1:1"
+      ],
+      "note": "Lunch buffet: 31 billed vs 25 budgeted at 350.",
+      "impact": "2100.00"
+    },
+    {
+      "finding_class": "SUPPLIER_MISMATCH",
+      "kind": "integrity",
+      "budget_line_id": "bl3",
+      "invoice_line_ids": [
+        "T36-A-A2:1"
+      ],
+      "note": "AV equipment: Budget expected Nordic AV Rentals, also billed by Polar AV Solutions."
+    },
+    {
+      "finding_class": "CROSS_SUPPLIER_DUPLICATE",
+      "kind": "money",
+      "budget_line_id": "bl3",
+      "invoice_line_ids": [
+        "T36-A-A1:1",
+        "T36-A-A2:1"
+      ],
+      "note": "AV equipment: billed by 2 Suppliers (Nordic AV Rentals, Polar AV Solutions).",
+      "impact": "1580.00"
+    }
+  ],
+  "known_pairings": {
+    "T36-A-V1:1": "bl1",
+    "T36-A-V1:2": null,
+    "T36-A-C1:1": "bl2",
+    "T36-A-A1:1": "bl3",
+    "T36-A-A2:1": "bl3"
+  },
+  "quarantined_invoice_ids": [],
+  "attribution_invariant": {
+    "net_invoiced": "26980.00",
+    "net_budgeted": "22750.00",
+    "sum_money_findings": "4230.00",
+    "sum_needs_review_net": "0.00",
+    "sum_not_invoiced": "0.00",
+    "variance": "4230.00",
+    "identity": "4230.00 + 0.00 - 0.00 = 4230.00 = 26980.00 - 22750.00"
+  },
+  "tuple_id": "T36",
+  "dims": {
+    "extraction": "clean",
+    "matching": "exact",
+    "scenario": "combined_findings",
+    "note": "price + quantity + cross-supplier (qty and price both deviate) + unbudgeted, all on one Event",
+    "variant": "0"
+  }
+}

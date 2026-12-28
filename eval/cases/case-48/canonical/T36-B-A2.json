@@ -1,0 +1,28 @@
+{
+  "invoice_number": "T36-B-A2",
+  "supplier_name": "Nordic AV Rentals",
+  "layout": "french",
+  "invoice_date": "2026-05-04",
+  "currency": "EUR",
+  "offer_reference": "T36-B",
+  "stated_participants": 30,
+  "lines": [
+    {
+      "description": "AV equipment",
+      "quantity": "1",
+      "unit": "pcs",
+      "unit_price": "605.00",
+      "vat_percentage": "15",
+      "net_amount": "605.00"
+    }
+  ],
+  "stated_subtotal_net": "605.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "15",
+      "base": "605.00",
+      "vat_amount": "90.75"
+    }
+  ],
+  "stated_total": "695.75"
+}

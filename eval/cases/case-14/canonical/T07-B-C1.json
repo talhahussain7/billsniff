@@ -1,0 +1,28 @@
+{
+  "invoice_number": "T07-B-C1",
+  "supplier_name": "Arctic Catering AS",
+  "layout": "fancy",
+  "invoice_date": "2026-05-02",
+  "currency": "EUR",
+  "offer_reference": "T07-B",
+  "stated_participants": 43,
+  "lines": [
+    {
+      "description": "Lunch buffet",
+      "quantity": "43",
+      "unit": "pcs",
+      "unit_price": "438.00",
+      "vat_percentage": "15",
+      "net_amount": "18834.00"
+    }
+  ],
+  "stated_subtotal_net": "18834.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "15",
+      "base": "18834.00",
+      "vat_amount": "2825.10"
+    }
+  ],
+  "stated_total": "21659.10"
+}

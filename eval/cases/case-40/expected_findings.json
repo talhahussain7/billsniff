@@ -1,0 +1,39 @@
+{
+  "event_reference": "T32-B",
+  "currency": "EUR",
+  "findings": [
+    {
+      "finding_class": "UNBUDGETED_LINE",
+      "kind": "money",
+      "budget_line_id": null,
+      "invoice_line_ids": [
+        "T32-B-V1:2"
+      ],
+      "note": "\"Booking fee\": no corresponding Budget Line.",
+      "impact": "150.00"
+    }
+  ],
+  "known_pairings": {
+    "T32-B-V1:1": "bl1",
+    "T32-B-V1:2": null,
+    "T32-B-C1:1": "bl2"
+  },
+  "quarantined_invoice_ids": [],
+  "attribution_invariant": {
+    "net_invoiced": "63730.00",
+    "net_budgeted": "63580.00",
+    "sum_money_findings": "150.00",
+    "sum_needs_review_net": "0.00",
+    "sum_not_invoiced": "0.00",
+    "variance": "150.00",
+    "identity": "150.00 + 0.00 - 0.00 = 150.00 = 63730.00 - 63580.00"
+  },
+  "tuple_id": "T32",
+  "dims": {
+    "extraction": "clean",
+    "matching": "exact",
+    "scenario": "unbudgeted_line",
+    "note": "fee line, no natural unit",
+    "variant": "1"
+  }
+}

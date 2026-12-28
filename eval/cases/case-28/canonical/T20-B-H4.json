@@ -1,0 +1,28 @@
+{
+  "invoice_number": "T20-B-H4",
+  "supplier_name": "Harborview Hotel",
+  "layout": "landscape",
+  "invoice_date": "2026-05-11",
+  "currency": "EUR",
+  "offer_reference": "T20-B",
+  "stated_participants": 20,
+  "lines": [
+    {
+      "description": "Hotel single room, 16-18 Jun",
+      "quantity": "1",
+      "unit": "pcs",
+      "unit_price": "1020.00",
+      "vat_percentage": "12",
+      "net_amount": "1020.00"
+    }
+  ],
+  "stated_subtotal_net": "1020.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "12",
+      "base": "1020.00",
+      "vat_amount": "122.40"
+    }
+  ],
+  "stated_total": "1142.40"
+}

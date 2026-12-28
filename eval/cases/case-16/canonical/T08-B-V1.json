@@ -1,0 +1,28 @@
+{
+  "invoice_number": "T08-B-V1",
+  "supplier_name": "Lakeside Venue AS",
+  "layout": "standard",
+  "invoice_date": "2026-05-01",
+  "currency": "EUR",
+  "offer_reference": "T08-B",
+  "stated_participants": 46,
+  "lines": [
+    {
+      "description": "Meeting room, full day",
+      "quantity": "2",
+      "unit": "pcs",
+      "unit_price": "6459.00",
+      "vat_percentage": "15",
+      "net_amount": "12918.00"
+    }
+  ],
+  "stated_subtotal_net": "12918.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "15",
+      "base": "12918.00",
+      "vat_amount": "1937.70"
+    }
+  ],
+  "stated_total": "14856.70"
+}

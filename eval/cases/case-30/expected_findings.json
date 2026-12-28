@@ -1,0 +1,26 @@
+{
+  "event_reference": "T21-B",
+  "currency": "EUR",
+  "findings": [],
+  "known_pairings": {
+    "T21-B-V1:1": "bl1",
+    "T21-B-C1:1": "bl2"
+  },
+  "quarantined_invoice_ids": [],
+  "attribution_invariant": {
+    "net_invoiced": "49750.00",
+    "net_budgeted": "49750.00",
+    "sum_money_findings": "0.00",
+    "sum_needs_review_net": "0.00",
+    "sum_not_invoiced": "0.00",
+    "variance": "0.00",
+    "identity": "0.00 + 0.00 - 0.00 = 0.00 = 49750.00 - 49750.00"
+  },
+  "tuple_id": "T21",
+  "dims": {
+    "extraction": "merged_unit",
+    "matching": "abbreviation",
+    "scenario": "exact_match",
+    "variant": "1"
+  }
+}

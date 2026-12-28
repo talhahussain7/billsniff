@@ -1,0 +1,107 @@
+{
+  "schema_version": "2",
+  "offer_id": "T09-A",
+  "currency": "NOK",
+  "number_of_persons": 25,
+  "lines": [
+    {
+      "consumer_line_id": "bl0",
+      "name": "Meeting room, full day",
+      "offer_quantity": "1",
+      "in_price_excl_vat": "2600.00",
+      "in_price_incl_vat": "2990.0",
+      "vat_percentage": "15",
+      "supplier_name": "Fjord Conference Center"
+    },
+    {
+      "consumer_line_id": "bl1",
+      "name": "Breakout room hire",
+      "offer_quantity": "1",
+      "in_price_excl_vat": "900.00",
+      "in_price_incl_vat": "1035.0",
+      "vat_percentage": "15",
+      "supplier_name": "Fjord Conference Center"
+    },
+    {
+      "consumer_line_id": "bl2",
+      "name": "Projector & screen",
+      "offer_quantity": "1",
+      "in_price_excl_vat": "900.00",
+      "in_price_incl_vat": "1035.0",
+      "vat_percentage": "15",
+      "supplier_name": "Fjord Conference Center"
+    },
+    {
+      "consumer_line_id": "bl3",
+      "name": "Flipcharts & markers",
+      "offer_quantity": "4",
+      "in_price_excl_vat": "85.00",
+      "in_price_incl_vat": "97.75",
+      "vat_percentage": "15",
+      "supplier_name": "Fjord Conference Center"
+    },
+    {
+      "consumer_line_id": "bl4",
+      "name": "Catering package, refreshments",
+      "offer_quantity": "25",
+      "in_price_excl_vat": "90.00",
+      "in_price_incl_vat": "103.5",
+      "vat_percentage": "15",
+      "supplier_name": "Fjord Conference Center"
+    },
+    {
+      "consumer_line_id": "bl5",
+      "name": "Bottled water",
+      "offer_quantity": "25",
+      "in_price_excl_vat": "12.00",
+      "in_price_incl_vat": "13.8",
+      "vat_percentage": "15",
+      "supplier_name": "Fjord Conference Center"
+    },
+    {
+      "consumer_line_id": "bl6",
+      "name": "Delegate badges & lanyards",
+      "offer_quantity": "25",
+      "in_price_excl_vat": "8.00",
+      "in_price_incl_vat": "9.2",
+      "vat_percentage": "15",
+      "supplier_name": "Fjord Conference Center"
+    },
+    {
+      "consumer_line_id": "bl7",
+      "name": "Wi-Fi access",
+      "offer_quantity": "1",
+      "in_price_excl_vat": "350.00",
+      "in_price_incl_vat": "402.5",
+      "vat_percentage": "15",
+      "supplier_name": "Fjord Conference Center"
+    },
+    {
+      "consumer_line_id": "bl8",
+      "name": "Cloakroom staffing",
+      "offer_quantity": "1",
+      "in_price_excl_vat": "400.00",
+      "in_price_incl_vat": "460.0",
+      "vat_percentage": "15",
+      "supplier_name": "Fjord Conference Center"
+    },
+    {
+      "consumer_line_id": "bl9",
+      "name": "Venue cleaning",
+      "offer_quantity": "1",
+      "in_price_excl_vat": "500.00",
+      "in_price_incl_vat": "575.0",
+      "vat_percentage": "15",
+      "supplier_name": "Fjord Conference Center"
+    },
+    {
+      "consumer_line_id": "bl10",
+      "name": "Registration desk staffing",
+      "offer_quantity": "1",
+      "in_price_excl_vat": "450.00",
+      "in_price_incl_vat": "517.5",
+      "vat_percentage": "15",
+      "supplier_name": "Fjord Conference Center"
+    }
+  ]
+}

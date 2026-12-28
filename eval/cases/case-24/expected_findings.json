@@ -1,0 +1,47 @@
+{
+  "event_reference": "T18-B",
+  "currency": "EUR",
+  "findings": [
+    {
+      "finding_class": "PRICE_VARIANCE",
+      "kind": "money",
+      "budget_line_id": "bl1",
+      "invoice_line_ids": [
+        "T18-B-H1:1"
+      ],
+      "note": "Hotel single room: 13 x (1010 - 960).",
+      "impact": "650.00"
+    },
+    {
+      "finding_class": "QUANTITY_VARIANCE",
+      "kind": "money",
+      "budget_line_id": "bl2",
+      "invoice_line_ids": [
+        "T18-B-H1:2"
+      ],
+      "note": "Hotel double room: 9 billed vs 7 budgeted at 1500.",
+      "impact": "3000.00"
+    }
+  ],
+  "known_pairings": {
+    "T18-B-H1:1": "bl1",
+    "T18-B-H1:2": "bl2"
+  },
+  "quarantined_invoice_ids": [],
+  "attribution_invariant": {
+    "net_invoiced": "26630.00",
+    "net_budgeted": "22980.00",
+    "sum_money_findings": "3650.00",
+    "sum_needs_review_net": "0.00",
+    "sum_not_invoiced": "0.00",
+    "variance": "3650.00",
+    "identity": "3650.00 + 0.00 - 0.00 = 3650.00 = 26630.00 - 22980.00"
+  },
+  "tuple_id": "T18",
+  "dims": {
+    "extraction": "clean",
+    "matching": "dangerous-near-duplicate",
+    "scenario": "price_variance_isolated",
+    "variant": "1"
+  }
+}

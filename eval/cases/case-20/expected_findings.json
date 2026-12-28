@@ -1,0 +1,52 @@
+{
+  "event_reference": "T16-B",
+  "currency": "EUR",
+  "findings": [
+    {
+      "finding_class": "UNMATCHED_NEEDS_REVIEW",
+      "kind": "integrity",
+      "budget_line_id": null,
+      "invoice_line_ids": [
+        "T16-B-T1:1"
+      ],
+      "note": "\"Transfer\": no Budget Line bound with confidence.",
+      "exposure": "3250.00"
+    },
+    {
+      "finding_class": "NOT_INVOICED",
+      "kind": "integrity",
+      "budget_line_id": "bl1",
+      "invoice_line_ids": [],
+      "note": "Airport transfer, coach: budgeted, no Supplier has billed.",
+      "exposure": "3250.00"
+    },
+    {
+      "finding_class": "NOT_INVOICED",
+      "kind": "integrity",
+      "budget_line_id": "bl2",
+      "invoice_line_ids": [],
+      "note": "Airport transfer, minibus: budgeted, no Supplier has billed.",
+      "exposure": "1950.00"
+    }
+  ],
+  "known_pairings": {
+    "T16-B-T1:1": null
+  },
+  "quarantined_invoice_ids": [],
+  "attribution_invariant": {
+    "net_invoiced": "3250.00",
+    "net_budgeted": "5200.00",
+    "sum_money_findings": "0.00",
+    "sum_needs_review_net": "3250.00",
+    "sum_not_invoiced": "5200.00",
+    "variance": "-1950.00",
+    "identity": "0.00 + 3250.00 - 5200.00 = -1950.00 = 3250.00 - 5200.00"
+  },
+  "tuple_id": "T16",
+  "dims": {
+    "extraction": "clean",
+    "matching": "ambiguous",
+    "scenario": "unmatched_needs_review",
+    "variant": "1"
+  }
+}

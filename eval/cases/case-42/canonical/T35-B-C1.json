@@ -1,0 +1,28 @@
+{
+  "invoice_number": "T35-B-C1",
+  "supplier_name": "Nordvik Catering",
+  "layout": "standard",
+  "invoice_date": "2026-05-02",
+  "currency": "EUR",
+  "offer_reference": "T35-B",
+  "stated_participants": 85,
+  "lines": [
+    {
+      "description": "Lunch buffet",
+      "quantity": "85",
+      "unit": "pcs",
+      "unit_price": "620.00",
+      "vat_percentage": "15",
+      "net_amount": "52700.00"
+    }
+  ],
+  "stated_subtotal_net": "52700.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "15",
+      "base": "52700.00",
+      "vat_amount": "7905.00"
+    }
+  ],
+  "stated_total": "60605.00"
+}

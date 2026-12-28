@@ -1,0 +1,26 @@
+{
+  "schema_version": "2",
+  "offer_id": "T17-A",
+  "currency": "NOK",
+  "number_of_persons": 15,
+  "lines": [
+    {
+      "consumer_line_id": "bl1",
+      "name": "Welcome dinner",
+      "offer_quantity": "15",
+      "in_price_excl_vat": "600.00",
+      "in_price_incl_vat": "690.0",
+      "vat_percentage": "15",
+      "supplier_name": "Arctic Catering AS"
+    },
+    {
+      "consumer_line_id": "bl2",
+      "name": "Farewell dinner",
+      "offer_quantity": "15",
+      "in_price_excl_vat": "650.00",
+      "in_price_incl_vat": "747.5",
+      "vat_percentage": "15",
+      "supplier_name": "Arctic Catering AS"
+    }
+  ]
+}

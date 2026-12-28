@@ -1,0 +1,36 @@
+{
+  "invoice_number": "T19-A-T1",
+  "supplier_name": "Nordkap Transfers",
+  "layout": "standard",
+  "invoice_date": "2026-04-06",
+  "currency": "NOK",
+  "offer_reference": "T19-A",
+  "stated_participants": 15,
+  "lines": [
+    {
+      "description": "Airport transfer - coach",
+      "quantity": "3",
+      "unit": "pcs",
+      "unit_price": "3000.00",
+      "vat_percentage": "15",
+      "net_amount": "9000.00"
+    },
+    {
+      "description": "Airport transfer - minibus",
+      "quantity": "3",
+      "unit": "pcs",
+      "unit_price": "1840.00",
+      "vat_percentage": "15",
+      "net_amount": "5520.00"
+    }
+  ],
+  "stated_subtotal_net": "14520.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "15",
+      "base": "14520.00",
+      "vat_amount": "2178.00"
+    }
+  ],
+  "stated_total": "16698.00"
+}

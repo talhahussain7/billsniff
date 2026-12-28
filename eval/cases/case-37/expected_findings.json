@@ -1,0 +1,39 @@
+{
+  "event_reference": "T31-A",
+  "currency": "NOK",
+  "findings": [
+    {
+      "finding_class": "UNBUDGETED_LINE",
+      "kind": "money",
+      "budget_line_id": null,
+      "invoice_line_ids": [
+        "T31-A-V1:2"
+      ],
+      "note": "\"Loyalty discount\": no corresponding Budget Line.",
+      "impact": "-300.00"
+    }
+  ],
+  "known_pairings": {
+    "T31-A-V1:1": "bl1",
+    "T31-A-V1:2": null,
+    "T31-A-C1:1": "bl2"
+  },
+  "quarantined_invoice_ids": [],
+  "attribution_invariant": {
+    "net_invoiced": "56248.00",
+    "net_budgeted": "56548.00",
+    "sum_money_findings": "-300.00",
+    "sum_needs_review_net": "0.00",
+    "sum_not_invoiced": "0.00",
+    "variance": "-300.00",
+    "identity": "-300.00 + 0.00 - 0.00 = -300.00 = 56248.00 - 56548.00"
+  },
+  "tuple_id": "T31",
+  "dims": {
+    "extraction": "clean",
+    "matching": "exact",
+    "scenario": "unbudgeted_line",
+    "note": "discount line, negative net",
+    "variant": "0"
+  }
+}

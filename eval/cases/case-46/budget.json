@@ -1,0 +1,44 @@
+{
+  "schema_version": "2",
+  "offer_id": "T33-B",
+  "currency": "EUR",
+  "number_of_persons": 25,
+  "lines": [
+    {
+      "consumer_line_id": "bl0",
+      "name": "Conference dinner, food",
+      "offer_quantity": "25",
+      "in_price_excl_vat": "57.00",
+      "in_price_incl_vat": "65.55",
+      "vat_percentage": "15",
+      "supplier_name": "Nordvik Catering"
+    },
+    {
+      "consumer_line_id": "bl1",
+      "name": "Conference dinner, wine pairing",
+      "offer_quantity": "25",
+      "in_price_excl_vat": "26.00",
+      "in_price_incl_vat": "32.5",
+      "vat_percentage": "25",
+      "supplier_name": "Nordvik Catering"
+    },
+    {
+      "consumer_line_id": "bl2",
+      "name": "Printed programme booklets",
+      "offer_quantity": "25",
+      "in_price_excl_vat": "7.00",
+      "in_price_incl_vat": "7.0",
+      "vat_percentage": "0",
+      "supplier_name": "Nordvik Catering"
+    },
+    {
+      "consumer_line_id": "bl3",
+      "name": "Bottled water",
+      "offer_quantity": "25",
+      "in_price_excl_vat": "4.00",
+      "in_price_incl_vat": "4.4",
+      "vat_percentage": "10",
+      "supplier_name": "Nordvik Catering"
+    }
+  ]
+}

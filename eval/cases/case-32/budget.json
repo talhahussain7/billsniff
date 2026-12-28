@@ -1,0 +1,62 @@
+{
+  "schema_version": "2",
+  "offer_id": "T24-B",
+  "currency": "EUR",
+  "number_of_persons": 50,
+  "lines": [
+    {
+      "consumer_line_id": "bl0",
+      "name": "Service 0",
+      "offer_quantity": "50",
+      "in_price_excl_vat": "200.00",
+      "in_price_incl_vat": "230.0",
+      "vat_percentage": "15",
+      "supplier_name": "Lakeside Venue AS"
+    },
+    {
+      "consumer_line_id": "bl1",
+      "name": "Service 1",
+      "offer_quantity": "2",
+      "in_price_excl_vat": "400.00",
+      "in_price_incl_vat": "460.0",
+      "vat_percentage": "15",
+      "supplier_name": "Arctic Catering AS"
+    },
+    {
+      "consumer_line_id": "bl2",
+      "name": "Service 2",
+      "offer_quantity": "3",
+      "in_price_excl_vat": "600.00",
+      "in_price_incl_vat": "690.0",
+      "vat_percentage": "15",
+      "supplier_name": "Polar AV Solutions"
+    },
+    {
+      "consumer_line_id": "bl3",
+      "name": "Service 3",
+      "offer_quantity": "4",
+      "in_price_excl_vat": "800.00",
+      "in_price_incl_vat": "920.0",
+      "vat_percentage": "15",
+      "supplier_name": "Birchwood Hotel"
+    },
+    {
+      "consumer_line_id": "bl4",
+      "name": "Service 4",
+      "offer_quantity": "5",
+      "in_price_excl_vat": "1000.00",
+      "in_price_incl_vat": "1150.0",
+      "vat_percentage": "15",
+      "supplier_name": "Fjellveien Coaches"
+    },
+    {
+      "consumer_line_id": "bl5",
+      "name": "Service 5",
+      "offer_quantity": "6",
+      "in_price_excl_vat": "1200.00",
+      "in_price_incl_vat": "1380.0",
+      "vat_percentage": "15",
+      "supplier_name": "Lakeside Venue AS"
+    }
+  ]
+}

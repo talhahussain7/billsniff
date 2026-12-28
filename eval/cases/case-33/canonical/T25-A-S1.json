@@ -1,0 +1,28 @@
+{
+  "invoice_number": "T25-A-S1",
+  "supplier_name": "Nordvik Catering",
+  "layout": "reordered",
+  "invoice_date": "2026-04-12",
+  "currency": "NOK",
+  "offer_reference": "T25-A",
+  "stated_participants": 40,
+  "lines": [
+    {
+      "description": "Service 1",
+      "quantity": "2",
+      "unit": "pcs",
+      "unit_price": "400.00",
+      "vat_percentage": "15",
+      "net_amount": "800.00"
+    }
+  ],
+  "stated_subtotal_net": "800.00",
+  "stated_vat_breakdown": [
+    {
+      "vat_percentage": "15",
+      "base": "800.00",
+      "vat_amount": "120.00"
+    }
+  ],
+  "stated_total": "920.00"
+}

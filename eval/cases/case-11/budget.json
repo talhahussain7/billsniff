@@ -1,0 +1,26 @@
+{
+  "schema_version": "2",
+  "offer_id": "T06-A",
+  "currency": "NOK",
+  "number_of_persons": 35,
+  "lines": [
+    {
+      "consumer_line_id": "bl1",
+      "name": "Meeting room, full day",
+      "offer_quantity": "2",
+      "in_price_excl_vat": "6185.00",
+      "in_price_incl_vat": "7112.75",
+      "vat_percentage": "15",
+      "supplier_name": "Fjord Conference Center"
+    },
+    {
+      "consumer_line_id": "bl2",
+      "name": "Lunch buffet",
+      "offer_quantity": "35",
+      "in_price_excl_vat": "415.00",
+      "in_price_incl_vat": "477.25",
+      "vat_percentage": "15",
+      "supplier_name": "Arctic Catering AS"
+    }
+  ]
+}
